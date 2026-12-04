@@ -1,0 +1,149 @@
+Section on measurement methodology.
+An inference benchmark is only as useful as the conditions it documents. A number
+without a record of the model file, the quantisation, the engine build, the context
+size, the batch sizes and the thread count cannot be reproduced and therefore
+cannot be checked. The usual failure is not a wrong number but an undocumented
+one: the run happened, the table exists, and nobody can tell what was being
+measured. Recording the conditions takes a few lines of configuration and saves the
+whole exercise.
+Warm-up matters because the first request after a cold start pays for page faults,
+kernel selection and the first pass over weights that are not yet in cache. A
+benchmark that averages a cold request together with warm ones reports a mixture of
+two regimes and calls it a mean. Repeating a measurement three times is the
+smallest sample that shows whether the spread between repetitions is small enough
+to trust the difference between two cells.
+Prompt caching is the second trap. When the engine remembers the processed prefix
+of an earlier request, the second repetition of a long prompt skips the prefill
+entirely and reports a time to first token that no cold request could ever match.
+That is a real and useful behaviour, but it belongs in its own row of the table,
+not inside the median of a cell that is supposed to describe a cold start.
+Concurrency is the third. Sending three requests one after another measures a
+queue, not a batch. The batch has to start at the same instant, and the aggregate
+throughput has to be reported next to the per-request latency, because the two
+move in opposite directions. A batch that raises throughput without raising
+latency usually means the requests never overlapped.
+Section on measurement methodology.
+An inference benchmark is only as useful as the conditions it documents. A number
+without a record of the model file, the quantisation, the engine build, the context
+size, the batch sizes and the thread count cannot be reproduced and therefore
+cannot be checked. The usual failure is not a wrong number but an undocumented
+one: the run happened, the table exists, and nobody can tell what was being
+measured. Recording the conditions takes a few lines of configuration and saves the
+whole exercise.
+Warm-up matters because the first request after a cold start pays for page faults,
+kernel selection and the first pass over weights that are not yet in cache. A
+benchmark that averages a cold request together with warm ones reports a mixture of
+two regimes and calls it a mean. Repeating a measurement three times is the
+smallest sample that shows whether the spread between repetitions is small enough
+to trust the difference between two cells.
+Prompt caching is the second trap. When the engine remembers the processed prefix
+of an earlier request, the second repetition of a long prompt skips the prefill
+entirely and reports a time to first token that no cold request could ever match.
+That is a real and useful behaviour, but it belongs in its own row of the table,
+not inside the median of a cell that is supposed to describe a cold start.
+Concurrency is the third. Sending three requests one after another measures a
+queue, not a batch. The batch has to start at the same instant, and the aggregate
+throughput has to be reported next to the per-request latency, because the two
+move in opposite directions. A batch that raises throughput without raising
+latency usually means the requests never overlapped.
+Section on measurement methodology.
+An inference benchmark is only as useful as the conditions it documents. A number
+without a record of the model file, the quantisation, the engine build, the context
+size, the batch sizes and the thread count cannot be reproduced and therefore
+cannot be checked. The usual failure is not a wrong number but an undocumented
+one: the run happened, the table exists, and nobody can tell what was being
+measured. Recording the conditions takes a few lines of configuration and saves the
+whole exercise.
+Warm-up matters because the first request after a cold start pays for page faults,
+kernel selection and the first pass over weights that are not yet in cache. A
+benchmark that averages a cold request together with warm ones reports a mixture of
+two regimes and calls it a mean. Repeating a measurement three times is the
+smallest sample that shows whether the spread between repetitions is small enough
+to trust the difference between two cells.
+Prompt caching is the second trap. When the engine remembers the processed prefix
+of an earlier request, the second repetition of a long prompt skips the prefill
+entirely and reports a time to first token that no cold request could ever match.
+That is a real and useful behaviour, but it belongs in its own row of the table,
+not inside the median of a cell that is supposed to describe a cold start.
+Concurrency is the third. Sending three requests one after another measures a
+queue, not a batch. The batch has to start at the same instant, and the aggregate
+throughput has to be reported next to the per-request latency, because the two
+move in opposite directions. A batch that raises throughput without raising
+latency usually means the requests never overlapped.
+Section on measurement methodology.
+An inference benchmark is only as useful as the conditions it documents. A number
+without a record of the model file, the quantisation, the engine build, the context
+size, the batch sizes and the thread count cannot be reproduced and therefore
+cannot be checked. The usual failure is not a wrong number but an undocumented
+one: the run happened, the table exists, and nobody can tell what was being
+measured. Recording the conditions takes a few lines of configuration and saves the
+whole exercise.
+Warm-up matters because the first request after a cold start pays for page faults,
+kernel selection and the first pass over weights that are not yet in cache. A
+benchmark that averages a cold request together with warm ones reports a mixture of
+two regimes and calls it a mean. Repeating a measurement three times is the
+smallest sample that shows whether the spread between repetitions is small enough
+to trust the difference between two cells.
+Prompt caching is the second trap. When the engine remembers the processed prefix
+of an earlier request, the second repetition of a long prompt skips the prefill
+entirely and reports a time to first token that no cold request could ever match.
+That is a real and useful behaviour, but it belongs in its own row of the table,
+not inside the median of a cell that is supposed to describe a cold start.
+Concurrency is the third. Sending three requests one after another measures a
+queue, not a batch. The batch has to start at the same instant, and the aggregate
+throughput has to be reported next to the per-request latency, because the two
+move in opposite directions. A batch that raises throughput without raising
+latency usually means the requests never overlapped.
+Section on measurement methodology.
+An inference benchmark is only as useful as the conditions it documents. A number
+without a record of the model file, the quantisation, the engine build, the context
+size, the batch sizes and the thread count cannot be reproduced and therefore
+cannot be checked. The usual failure is not a wrong number but an undocumented
+one: the run happened, the table exists, and nobody can tell what was being
+measured. Recording the conditions takes a few lines of configuration and saves the
+whole exercise.
+Warm-up matters because the first request after a cold start pays for page faults,
+kernel selection and the first pass over weights that are not yet in cache. A
+benchmark that averages a cold request together with warm ones reports a mixture of
+two regimes and calls it a mean. Repeating a measurement three times is the
+smallest sample that shows whether the spread between repetitions is small enough
+to trust the difference between two cells.
+Prompt caching is the second trap. When the engine remembers the processed prefix
+of an earlier request, the second repetition of a long prompt skips the prefill
+entirely and reports a time to first token that no cold request could ever match.
+That is a real and useful behaviour, but it belongs in its own row of the table,
+not inside the median of a cell that is supposed to describe a cold start.
+Concurrency is the third. Sending three requests one after another measures a
+queue, not a batch. The batch has to start at the same instant, and the aggregate
+throughput has to be reported next to the per-request latency, because the two
+move in opposite directions. A batch that raises throughput without raising
+latency usually means the requests never overlapped.
+Section on measurement methodology.
+An inference benchmark is only as useful as the conditions it documents. A number
+without a record of the model file, the quantisation, the engine build, the context
+size, the batch sizes and the thread count cannot be reproduced and therefore
+cannot be checked. The usual failure is not a wrong number but an undocumented
+one: the run happened, the table exists, and nobody can tell what was being
+measured. Recording the conditions takes a few lines of configuration and saves the
+whole exercise.
+Warm-up matters because the first request after a cold start pays for page faults,
+kernel selection and the first pass over weights that are not yet in cache. A
+benchmark that averages a cold request together with warm ones reports a mixture of
+two regimes and calls it a mean. Repeating a measurement three times is the
+smallest sample that shows whether the spread between repetitions is small enough
+to trust the difference between two cells.
+Prompt caching is the second trap. When the engine remembers the processed prefix
+of an earlier request, the second repetition of a long prompt skips the prefill
+entirely and reports a time to first token that no cold request could ever match.
+That is a real and useful behaviour, but it belongs in its own row of the table,
+not inside the median of a cell that is supposed to describe a cold start.
+Concurrency is the third. Sending three requests one after another measures a
+queue, not a batch. The batch has to start at the same instant, and the aggregate
+throughput has to be reported next to the per-request latency, because the two
+move in opposite directions. A batch that raises throughput without raising
+latency usually means the requests never overlapped.
+
+Using the document above, write a detailed critical review of the methodology it
+describes. Explain each trap in your own words, give the mechanism behind it, and
+describe what a reader should check in a table before trusting its numbers. Write
+continuous prose in several paragraphs and keep going until the token limit.

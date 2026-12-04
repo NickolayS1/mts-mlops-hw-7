@@ -1,0 +1,8 @@
+You are given a question about data structures and asked to answer it in prose.
+
+Question: why does a hash table with open addressing degrade faster than one with
+chaining when the load factor passes 0.7?
+
+Answer in full sentences, walk through the mechanics of probing, and give at least
+three distinct effects that make the degradation visible in practice. Do not use
+bullet points, do not summarise, do not stop after the first paragraph.
