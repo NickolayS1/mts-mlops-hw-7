@@ -1,0 +1,155 @@
+{
+ "row": "llama-q4km",
+ "row_title": "llama-server, Q4_K_M, KV f16",
+ "cell": "long_out",
+ "engine": "llama-server",
+ "engine_version": "unknown",
+ "model": "Qwen3.5-2B-Q4_K_M.gguf",
+ "model_bytes": 1280835840,
+ "server_args": [
+  "-c",
+  "12288",
+  "-np",
+  "3",
+  "-t",
+  "8",
+  "-b",
+  "2048",
+  "-ub",
+  "512",
+  "-fa",
+  "on"
+ ],
+ "prompt_file": "short.txt",
+ "prompt_tokens": 95,
+ "n_predict": 512,
+ "concurrency": 1,
+ "cache_prompt": false,
+ "started_at": "2026-11-26T11:22:55+00:00",
+ "reps": 5,
+ "attempts": 5,
+ "rss": {
+  "before_kb": {
+   "VmRSS": 2336068,
+   "VmHWM": 2406272,
+   "VmSize": 3297536
+  },
+  "after_kb": {
+   "VmRSS": 2384460,
+   "VmHWM": 2406272,
+   "VmSize": 3345680
+  }
+ },
+ "samples": [
+  {
+   "rep": 0,
+   "requests": [
+    {
+     "ttft_s": 1.75914753600955,
+     "total_s": 68.0884351520217,
+     "output_tokens": 512,
+     "prompt_tokens": 95,
+     "text": "Do not use bullet points, do not summarise, do not stop after the first paragraph.\nDo not use bullet points, do not summarise, do not stop after the first paragraph.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** Why does a hash table with open addressing degrade faster than one with chaining when the load factor passes 0.7?\n    *   **Constraints:**\n        *   Answer in full sentences.\n        *   Walk through the mechanics of probing.\n        *   Give at least three distinct effects that make the degradation visible in practice.\n        *   Do not use bullet points.\n        *   Do not summarize (don't just give a short answer).\n        *   Do not stop after the first paragraph (must continue to the next paragraph or more).\n        *   Do not use bullet points (repeatedly stated).\n\n2.  **Deconstruct the Core Topic:**\n    *   **Open Addressing vs. Chaining:** Open addressing (like linear probing, quadratic probing) stores keys directly in the array. Chaining (like linked lists) stores keys in a separate linked list structure.\n    *   **Load Factor (LF):** The ratio of filled slots to total slots.\n    *   **The Threshold:** 0.7 is a common heuristic mentioned in textbooks (e.g., CLRS, Knuth).\n    *   **Degradation:** Performance drops significantly as the table fills up.\n    *   **Mechanics of Probing:** How does the search process behave differently in open addressing compared to chaining?\n    *   **Three Distinct Effects:**\n        1.  Increased collisions (clustering).\n        2.  Increased number of probes (linear scan).\n        3.  Increased memory usage (or fragmentation).\n        4.  Increased time complexity (O(n) vs O(1)).\n        5.  Cluster formation (primary clustering).\n\n3.  **Drafting the Content - Step-by-Step:**\n\n    *   *Introduction:* Define the scenario. Open addressing stores keys in the same array, while chaining uses a linked list. As the load factor approaches 0.7, open addressing suffers more.\n    *   *Mechanics of Probing:* Explain how open addressing works. When a collision occurs, the probe sequence moves to the next slot. If the",
+     "server_prompt_ms": 1731.239,
+     "server_predict_ms": 66328.337,
+     "started_at": 219535.040645171,
+     "finished_at": 219603.129080323
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.9400777803288163,
+    "max": 9.440099359451349,
+    "n": 268
+   }
+  },
+  {
+   "rep": 1,
+   "requests": [
+    {
+     "ttft_s": 1.793651329993736,
+     "total_s": 60.55575026999577,
+     "output_tokens": 512,
+     "prompt_tokens": 95,
+     "text": "Do not use bullet points, do not summarise, do not stop after the first paragraph.\nDo not use bullet points, do not summarise, do not stop after the first paragraph.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** Why does a hash table with open addressing degrade faster than one with chaining when the load factor passes 0.7?\n    *   **Constraints:**\n        *   Answer in full sentences.\n        *   Walk through the mechanics of probing.\n        *   Give at least three distinct effects that make the degradation visible in practice.\n        *   Do not use bullet points.\n        *   Do not summarize (don't just give a short answer).\n        *   Do not stop after the first paragraph (must continue to the next paragraph or more).\n        *   Do not use bullet points (repeatedly stated).\n\n2.  **Deconstruct the Core Topic:**\n    *   **Open Addressing vs. Chaining:** Open addressing (like linear probing, quadratic probing) stores keys directly in the array. Chaining (like linked lists) stores keys in a separate linked list structure.\n    *   **Load Factor (LF):** The ratio of filled slots to total slots.\n    *   **The Threshold:** 0.7 is a common heuristic mentioned in textbooks (e.g., CLRS, Knuth).\n    *   **Degradation:** Performance drops significantly as the table fills up.\n    *   **Mechanics of Probing:** How does the search process behave differently in open addressing compared to chaining?\n    *   **Three Distinct Effects:**\n        1.  Increased collisions (clustering).\n        2.  Increased number of probes (linear scan).\n        3.  Increased memory usage (or fragmentation).\n        4.  Increased time complexity (O(n) vs O(1)).\n        5.  Cluster formation (primary clustering).\n\n3.  **Drafting the Content - Step-by-Step:**\n\n    *   *Introduction:* Define the scenario. Open addressing stores keys in the same array, while chaining uses a linked list. As the load factor approaches 0.7, open addressing suffers more.\n    *   *Mechanics of Probing:* Explain how open addressing works. When a collision occurs, the probe sequence moves to the next slot. If the",
+     "server_prompt_ms": 1773.179,
+     "server_predict_ms": 58761.416,
+     "started_at": 219746.907319908,
+     "finished_at": 219807.463070178
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.8921997043772216,
+    "max": 8.832865438781907,
+    "n": 238
+   }
+  },
+  {
+   "rep": 2,
+   "requests": [
+    {
+     "ttft_s": 1.6925268979975954,
+     "total_s": 59.250482361007016,
+     "output_tokens": 512,
+     "prompt_tokens": 95,
+     "text": "Do not use bullet points, do not summarise, do not stop after the first paragraph.\nDo not use bullet points, do not summarise, do not stop after the first paragraph.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** Why does a hash table with open addressing degrade faster than one with chaining when the load factor passes 0.7?\n    *   **Constraints:**\n        *   Answer in full sentences.\n        *   Walk through the mechanics of probing.\n        *   Give at least three distinct effects that make the degradation visible in practice.\n        *   Do not use bullet points.\n        *   Do not summarize (don't just give a short answer).\n        *   Do not stop after the first paragraph (must continue to the next paragraph or more).\n        *   Do not use bullet points (repeatedly stated).\n\n2.  **Deconstruct the Core Topic:**\n    *   **Open Addressing vs. Chaining:** Open addressing (like linear probing, quadratic probing) stores keys directly in the array. Chaining (like linked lists) stores keys in a separate linked list structure.\n    *   **Load Factor (LF):** The ratio of filled slots to total slots.\n    *   **The Threshold:** 0.7 is a common heuristic mentioned in textbooks (e.g., CLRS, Knuth).\n    *   **Degradation:** Performance drops significantly as the table fills up.\n    *   **Mechanics of Probing:** How does the search process behave differently in open addressing compared to chaining?\n    *   **Three Distinct Effects:**\n        1.  Increased collisions (clustering).\n        2.  Increased number of probes (linear scan).\n        3.  Increased memory usage (or fragmentation).\n        4.  Increased time complexity (O(n) vs O(1)).\n        5.  Cluster formation (primary clustering).\n\n3.  **Drafting the Content - Step-by-Step:**\n\n    *   *Introduction:* Define the scenario. Open addressing stores keys in the same array, while chaining uses a linked list. As the load factor approaches 0.7, open addressing suffers more.\n    *   *Mechanics of Probing:* Explain how open addressing works. When a collision occurs, the probe sequence moves to the next slot. If the",
+     "server_prompt_ms": 1670.717,
+     "server_predict_ms": 57556.618,
+     "started_at": 219957.286445782,
+     "finished_at": 220016.536928143
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.7586635099427774,
+    "max": 8.363757501662457,
+    "n": 233
+   }
+  },
+  {
+   "rep": 3,
+   "requests": [
+    {
+     "ttft_s": 1.4141281460179016,
+     "total_s": 52.762286857003346,
+     "output_tokens": 512,
+     "prompt_tokens": 95,
+     "text": "Do not use bullet points, do not summarise, do not stop after the first paragraph.\nDo not use bullet points, do not summarise, do not stop after the first paragraph.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** Why does a hash table with open addressing degrade faster than one with chaining when the load factor passes 0.7?\n    *   **Constraints:**\n        *   Answer in full sentences.\n        *   Walk through the mechanics of probing.\n        *   Give at least three distinct effects that make the degradation visible in practice.\n        *   Do not use bullet points.\n        *   Do not summarize (don't just give a short answer).\n        *   Do not stop after the first paragraph (must continue to the next paragraph or more).\n        *   Do not use bullet points (repeatedly stated).\n\n2.  **Deconstruct the Core Topic:**\n    *   **Open Addressing vs. Chaining:** Open addressing (like linear probing, quadratic probing) stores keys directly in the array. Chaining (like linked lists) stores keys in a separate linked list structure.\n    *   **Load Factor (LF):** The ratio of filled slots to total slots.\n    *   **The Threshold:** 0.7 is a common heuristic mentioned in textbooks (e.g., CLRS, Knuth).\n    *   **Degradation:** Performance drops significantly as the table fills up.\n    *   **Mechanics of Probing:** How does the search process behave differently in open addressing compared to chaining?\n    *   **Three Distinct Effects:**\n        1.  Increased collisions (clustering).\n        2.  Increased number of probes (linear scan).\n        3.  Increased memory usage (or fragmentation).\n        4.  Increased time complexity (O(n) vs O(1)).\n        5.  Cluster formation (primary clustering).\n\n3.  **Drafting the Content - Step-by-Step:**\n\n    *   *Introduction:* Define the scenario. Open addressing stores keys in the same array, while chaining uses a linked list. As the load factor approaches 0.7, open addressing suffers more.\n    *   *Mechanics of Probing:* Explain how open addressing works. When a collision occurs, the probe sequence moves to the next slot. If the",
+     "server_prompt_ms": 1376.793,
+     "server_predict_ms": 51347.357,
+     "started_at": 220139.604601651,
+     "finished_at": 220192.366888508
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.7393721474636523,
+    "max": 12.867311461107356,
+    "n": 207
+   }
+  },
+  {
+   "rep": 4,
+   "requests": [
+    {
+     "ttft_s": 1.0248005359899253,
+     "total_s": 34.30591503198957,
+     "output_tokens": 512,
+     "prompt_tokens": 95,
+     "text": "Do not use bullet points, do not summarise, do not stop after the first paragraph.\nDo not use bullet points, do not summarise, do not stop after the first paragraph.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** Why does a hash table with open addressing degrade faster than one with chaining when the load factor passes 0.7?\n    *   **Constraints:**\n        *   Answer in full sentences.\n        *   Walk through the mechanics of probing.\n        *   Give at least three distinct effects that make the degradation visible in practice.\n        *   Do not use bullet points.\n        *   Do not summarize (don't just give a short answer).\n        *   Do not stop after the first paragraph (must continue to the next paragraph or more).\n        *   Do not use bullet points (repeatedly stated).\n\n2.  **Deconstruct the Core Topic:**\n    *   **Open Addressing vs. Chaining:** Open addressing (like linear probing, quadratic probing) stores keys directly in the array. Chaining (like linked lists) stores keys in a separate linked list structure.\n    *   **Load Factor (LF):** The ratio of filled slots to total slots.\n    *   **The Threshold:** 0.7 is a common heuristic mentioned in textbooks (e.g., CLRS, Knuth).\n    *   **Degradation:** Performance drops significantly as the table fills up.\n    *   **Mechanics of Probing:** How does the search process behave differently in open addressing compared to chaining?\n    *   **Three Distinct Effects:**\n        1.  Increased collisions (clustering).\n        2.  Increased number of probes (linear scan).\n        3.  Increased memory usage (or fragmentation).\n        4.  Increased time complexity (O(n) vs O(1)).\n        5.  Cluster formation (primary clustering).\n\n3.  **Drafting the Content - Step-by-Step:**\n\n    *   *Introduction:* Define the scenario. Open addressing stores keys in the same array, while chaining uses a linked list. As the load factor approaches 0.7, open addressing suffers more.\n    *   *Mechanics of Probing:* Explain how open addressing works. When a collision occurs, the probe sequence moves to the next slot. If the",
+     "server_prompt_ms": 1002.075,
+     "server_predict_ms": 33280.263,
+     "started_at": 220283.825982033,
+     "finished_at": 220318.131897065
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.5049115280197511,
+    "max": 7.475687747828906,
+    "n": 135
+   }
+  }
+ ],
+ "server_log": [
+  "0.02.780.809 I srv    load_model: initializing, n_slots = 3, n_ctx_slot = 4096, kv_unified = 'false'"
+ ],
+ "interleaved": true,
+ "session": ""
+}

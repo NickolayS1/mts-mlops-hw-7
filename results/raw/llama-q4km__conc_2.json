@@ -1,0 +1,210 @@
+{
+ "row": "llama-q4km",
+ "row_title": "llama-server, Q4_K_M, KV f16",
+ "cell": "conc_2",
+ "engine": "llama-server",
+ "engine_version": "unknown",
+ "model": "Qwen3.5-2B-Q4_K_M.gguf",
+ "model_bytes": 1280835840,
+ "server_args": [
+  "-c",
+  "12288",
+  "-np",
+  "3",
+  "-t",
+  "8",
+  "-b",
+  "2048",
+  "-ub",
+  "512",
+  "-fa",
+  "on"
+ ],
+ "prompt_file": "short.txt",
+ "prompt_tokens": 95,
+ "n_predict": 128,
+ "concurrency": 2,
+ "cache_prompt": false,
+ "started_at": "2026-11-26T11:22:55+00:00",
+ "reps": 5,
+ "attempts": 5,
+ "rss": {
+  "before_kb": {
+   "VmRSS": 2384460,
+   "VmHWM": 2406272,
+   "VmSize": 3345680
+  },
+  "after_kb": {
+   "VmRSS": 2384460,
+   "VmHWM": 2406272,
+   "VmSize": 3345680
+  }
+ },
+ "samples": [
+  {
+   "rep": 0,
+   "requests": [
+    {
+     "ttft_s": 3.069293345004553,
+     "total_s": 34.20187900098972,
+     "output_tokens": 128,
+     "prompt_tokens": 95,
+     "text": "Do not use bullet points, do not summarise, do not stop after the first paragraph.\nDo not use bullet points, do not summarise, do not stop after the first paragraph.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** Why does a hash table with open addressing degrade faster than one with chaining when the load factor passes 0.7?\n    *   **Constraints:**\n        *   Answer in full sentences.\n        *   Walk through the mechanics of probing.\n        *   Give at least three distinct effects that make the degradation visible",
+     "server_prompt_ms": 3058.41,
+     "server_predict_ms": 31132.089,
+     "started_at": 219605.444277053,
+     "finished_at": 219639.646156054
+    },
+    {
+     "ttft_s": 3.0683606829843484,
+     "total_s": 34.20052902397583,
+     "output_tokens": 128,
+     "prompt_tokens": 95,
+     "text": "Do not use bullet points, do not summarise, do not stop after the first paragraph.\nDo not use bullet points, do not summarise, do not stop after the first paragraph.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** Why does a hash table with open addressing degrade faster than one with chaining when the load factor passes 0.7?\n    *   **Constraints:**\n        *   Answer in full sentences.\n        *   Walk through the mechanics of probing.\n        *   Give at least three distinct effects that make the degradation visible",
+     "server_prompt_ms": 3057.1,
+     "server_predict_ms": 31131.175,
+     "started_at": 219605.443882262,
+     "finished_at": 219639.644411286
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.8589461261822569,
+    "max": 9.366817050317673,
+    "n": 134
+   }
+  },
+  {
+   "rep": 1,
+   "requests": [
+    {
+     "ttft_s": 3.528503676992841,
+     "total_s": 33.57891264700447,
+     "output_tokens": 128,
+     "prompt_tokens": 95,
+     "text": "Do not use bullet points, do not summarise, do not stop after the first paragraph.\nDo not use bullet points, do not summarise, do not stop after the first paragraph.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** Why does a hash table with open addressing degrade faster than one with chaining when the load factor passes 0.7?\n    *   **Constraints:**\n        *   Answer in full sentences.\n        *   Walk through the mechanics of probing.\n        *   Give at least three distinct effects that make the degradation visible",
+     "server_prompt_ms": 1829.086,
+     "server_predict_ms": 30049.661,
+     "started_at": 219809.778834837,
+     "finished_at": 219843.357747484
+    },
+    {
+     "ttft_s": 3.2659457690024283,
+     "total_s": 33.48043446900556,
+     "output_tokens": 128,
+     "prompt_tokens": 95,
+     "text": "Do not use bullet points, do not summarise, do not stop after the first paragraph.\nDo not use bullet points, do not summarise, do not stop after the first paragraph.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** Why does a hash table with open addressing degrade faster than one with chaining when the load factor passes 0.7?\n    *   **Constraints:**\n        *   Answer in full sentences.\n        *   Walk through the mechanics of probing.\n        *   Give at least three distinct effects that make the degradation visible",
+     "server_prompt_ms": 3263.039,
+     "server_predict_ms": 30213.736,
+     "started_at": 219809.778195539,
+     "finished_at": 219843.258630008
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.807580996141415,
+    "max": 14.763243923132615,
+    "n": 132
+   }
+  },
+  {
+   "rep": 2,
+   "requests": [
+    {
+     "ttft_s": 2.7116030320175923,
+     "total_s": 25.797074589005206,
+     "output_tokens": 128,
+     "prompt_tokens": 95,
+     "text": "Do not use bullet points, do not summarise, do not stop after the first paragraph.\nDo not use bullet points, do not summarise, do not stop after the first paragraph.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** Why does a hash table with open addressing degrade faster than one with chaining when the load factor passes 0.7?\n    *   **Constraints:**\n        *   Answer in full sentences.\n        *   Walk through the mechanics of probing.\n        *   Give at least three distinct effects that make the degradation visible",
+     "server_prompt_ms": 2709.368,
+     "server_predict_ms": 23082.185,
+     "started_at": 220018.853913765,
+     "finished_at": 220044.650988354
+    },
+    {
+     "ttft_s": 2.719070882012602,
+     "total_s": 25.799974170018686,
+     "output_tokens": 128,
+     "prompt_tokens": 95,
+     "text": "Do not use bullet points, do not summarise, do not stop after the first paragraph.\nDo not use bullet points, do not summarise, do not stop after the first paragraph.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** Why does a hash table with open addressing degrade faster than one with chaining when the load factor passes 0.7?\n    *   **Constraints:**\n        *   Answer in full sentences.\n        *   Walk through the mechanics of probing.\n        *   Give at least three distinct effects that make the degradation visible",
+     "server_prompt_ms": 2716.137,
+     "server_predict_ms": 23080.112,
+     "started_at": 220018.853336507,
+     "finished_at": 220044.653310677
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.621238300311952,
+    "max": 7.924374178554294,
+    "n": 101
+   }
+  },
+  {
+   "rep": 3,
+   "requests": [
+    {
+     "ttft_s": 3.5844777559977956,
+     "total_s": 22.53012973300065,
+     "output_tokens": 128,
+     "prompt_tokens": 95,
+     "text": "Do not use bullet points, do not summarise, do not stop after the first paragraph.\nDo not use bullet points, do not summarise, do not stop after the first paragraph.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** Why does a hash table with open addressing degrade faster than one with chaining when the load factor passes 0.7?\n    *   **Constraints:**\n        *   Answer in full sentences.\n        *   Walk through the mechanics of probing.\n        *   Give at least three distinct effects that make the degradation visible",
+     "server_prompt_ms": 2144.634,
+     "server_predict_ms": 18944.689,
+     "started_at": 220194.679842936,
+     "finished_at": 220217.209972669
+    },
+    {
+     "ttft_s": 3.120509847998619,
+     "total_s": 22.458953421009937,
+     "output_tokens": 128,
+     "prompt_tokens": 95,
+     "text": "Do not use bullet points, do not summarise, do not stop after the first paragraph.\nDo not use bullet points, do not summarise, do not stop after the first paragraph.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** Why does a hash table with open addressing degrade faster than one with chaining when the load factor passes 0.7?\n    *   **Constraints:**\n        *   Answer in full sentences.\n        *   Walk through the mechanics of probing.\n        *   Give at least three distinct effects that make the degradation visible",
+     "server_prompt_ms": 3117.852,
+     "server_predict_ms": 19335.44,
+     "started_at": 220194.679342213,
+     "finished_at": 220217.138295634
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.5252699593664312,
+    "max": 8.84951833028786,
+    "n": 88
+   }
+  },
+  {
+   "rep": 4,
+   "requests": [
+    {
+     "ttft_s": 10.184314007987268,
+     "total_s": 25.24825162399793,
+     "output_tokens": 128,
+     "prompt_tokens": 95,
+     "text": "Do not use bullet points, do not summarise, do not stop after the first paragraph.\nDo not use bullet points, do not summarise, do not stop after the first paragraph.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** Why does a hash table with open addressing degrade faster than one with chaining when the load factor passes 0.7?\n    *   **Constraints:**\n        *   Answer in full sentences.\n        *   Walk through the mechanics of probing.\n        *   Give at least three distinct effects that make the degradation visible",
+     "server_prompt_ms": 10181.176,
+     "server_predict_ms": 15063.304,
+     "started_at": 220320.447922193,
+     "finished_at": 220345.696173817
+    },
+    {
+     "ttft_s": 10.183877428004052,
+     "total_s": 25.24712222299422,
+     "output_tokens": 128,
+     "prompt_tokens": 95,
+     "text": "Do not use bullet points, do not summarise, do not stop after the first paragraph.\nDo not use bullet points, do not summarise, do not stop after the first paragraph.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** Why does a hash table with open addressing degrade faster than one with chaining when the load factor passes 0.7?\n    *   **Constraints:**\n        *   Answer in full sentences.\n        *   Walk through the mechanics of probing.\n        *   Give at least three distinct effects that make the degradation visible",
+     "server_prompt_ms": 10179.92,
+     "server_predict_ms": 15062.219,
+     "started_at": 220320.447110212,
+     "finished_at": 220345.694232435
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.5785279080074817,
+    "max": 5.894621288878668,
+    "n": 99
+   }
+  }
+ ],
+ "server_log": [
+  "0.02.780.809 I srv    load_model: initializing, n_slots = 3, n_ctx_slot = 4096, kv_unified = 'false'"
+ ],
+ "interleaved": true,
+ "session": ""
+}

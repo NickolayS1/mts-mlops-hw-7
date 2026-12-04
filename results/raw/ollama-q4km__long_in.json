@@ -1,0 +1,195 @@
+{
+ "row": "ollama-q4km",
+ "row_title": "Ollama, Q4_K_M",
+ "cell": "long_in",
+ "engine": "ollama",
+ "engine_version": "0.40.18",
+ "model": "Qwen3.5-2B-Q4_K_M.gguf",
+ "model_bytes": 1280835840,
+ "server_args": [],
+ "prompt_file": "long.txt",
+ "prompt_tokens": 2244,
+ "n_predict": 128,
+ "concurrency": 1,
+ "cache_prompt": false,
+ "started_at": "2026-11-26T11:54:19+00:00",
+ "reps": 5,
+ "attempts": 5,
+ "rss": {
+  "before_kb": {
+   "VmRSS": 2892768,
+   "VmHWM": 2892996,
+   "VmSize": 6069536
+  },
+  "after_kb": {
+   "VmRSS": 2935036,
+   "VmHWM": 2935264,
+   "VmSize": 6111748
+  }
+ },
+ "samples": [
+  {
+   "rep": 0,
+   "requests": [
+    {
+     "ttft_s": 24.70399765399634,
+     "total_s": 37.548306860990124,
+     "output_tokens": 128,
+     "prompt_tokens": 2244,
+     "text": "Write the review in the first person, as if you are a researcher who has just\nfinished a benchmark run.\n\n<think>\n\n</think>\n\nAs I sit down to write this review, I am looking at the table that was generated from my own run, and I am immediately struck by how much I wish I had documented the specific conditions that produced these numbers. The document I am reading is a standard template for inference benchmarks, but it feels like a checklist rather than a guide for scientific rigor. The core issue is that a number without a record of the model file, quantisation, engine build, context size, batch sizes, and thread",
+     "server_prompt_ms": 24667.715,
+     "server_predict_ms": 12835.265,
+     "started_at": 221429.096001111,
+     "finished_at": 221466.644307972
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.9428058334284077,
+    "max": 9.323716931529276,
+    "n": 147
+   }
+  },
+  {
+   "rep": 1,
+   "requests": [
+    {
+     "ttft_s": 24.46790451402194,
+     "total_s": 47.56040841102367,
+     "output_tokens": 128,
+     "prompt_tokens": 2244,
+     "text": "Write the review in the first person, as if you are a researcher who has just\nfinished a benchmark run.\n\n<think>\n\n</think>\n\nAs I sit down to write this review, I am looking back at the raw data from my latest inference run, specifically the table that claims to represent the \"median latency\" for a standard 4K context model. I have spent the last hour trying to reproduce this number, and while I managed to get the table into my local database, the numbers are still elusive. This is not a failure of my hardware or my code; it is a failure of the methodology itself. The document I am",
+     "server_prompt_ms": 24428.32,
+     "server_predict_ms": 23085.906,
+     "started_at": 221593.665779788,
+     "finished_at": 221641.226188199
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.4326697643422586,
+    "max": 8.762255371669049,
+    "n": 186
+   }
+  },
+  {
+   "rep": 2,
+   "requests": [
+    {
+     "ttft_s": 22.316924329003086,
+     "total_s": 33.76597350699012,
+     "output_tokens": 128,
+     "prompt_tokens": 2244,
+     "text": "Write the review in the first person, as if you are a researcher who has just\nfinished a benchmark run.\n\n<think>\n\n</think>\n\nAs I sit down to write this review, I am looking back at the raw data from my latest inference run, specifically the table that claims to represent the \"median latency\" for a standard 4K context model. I have spent the last hour trying to reproduce this number, and while I managed to get the model to run, the resulting table is a disaster. It exists, it has a median, and it looks like a valid scientific result, but the underlying methodology is fundamentally flawed. I",
+     "server_prompt_ms": 22283.6,
+     "server_predict_ms": 11447.26,
+     "started_at": 221777.186304258,
+     "finished_at": 221810.952277765
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.7819345643832636,
+    "max": 7.970901458889558,
+    "n": 132
+   }
+  },
+  {
+   "rep": 3,
+   "requests": [
+    {
+     "ttft_s": 21.502463640994392,
+     "total_s": 40.39292883500457,
+     "output_tokens": 128,
+     "prompt_tokens": 2244,
+     "text": "Write the review in the first person, as if you are a researcher who has just\nfinished a benchmark run.\n\n<think>\n\n</think>\n\nAs I sit down to write this review, I am looking at the table that has just been generated for the `long_in-3` measurement run. It is a table of 100 rows, each representing a single request, with columns for latency and throughput. The headline number is 12.4ms, which looks like a solid, respectable inference time. However, as a researcher who has spent the last hour debugging this specific run, I must admit that this number is a",
+     "server_prompt_ms": 21453.562,
+     "server_predict_ms": 18889.264,
+     "started_at": 221919.883197035,
+     "finished_at": 221960.27612587
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.6714500374805923,
+    "max": 7.836972078390457,
+    "n": 158
+   }
+  },
+  {
+   "rep": 4,
+   "requests": [
+    {
+     "ttft_s": 22.615130534017226,
+     "total_s": 34.70144804302254,
+     "output_tokens": 128,
+     "prompt_tokens": 2244,
+     "text": "Do not use the document as a source of ideas.\n\n<think>\n\n</think>\n\nThe provided text outlines a critical framework for evaluating inference benchmarks, specifically targeting the pitfalls of measurement methodology that lead to unreliable data. The core argument is that a benchmark's utility is entirely dependent on the transparency of its conditions; without explicit documentation of the model file, quantization, engine build, context size, batch sizes, and thread count, a number cannot be reproduced or verified, resulting in an undocumented failure rather than a wrong numerical result. The text emphasizes that the most common error is not a discrepancy in the reported value itself, but a failure to record the",
+     "server_prompt_ms": 22572.983,
+     "server_predict_ms": 12083.726,
+     "started_at": 222095.528126781,
+     "finished_at": 222130.229574824
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.6975683034925733,
+    "max": 7.76712693249641,
+    "n": 136
+   }
+  }
+ ],
+ "server_log": [
+  "time=2026-11-26T14:54:20.181+03:00 level=INFO source=routes.go:2484 msg=\"server config\" env=\"map[CUDA_VISIBLE_DEVICES: GGML_VK_VISIBLE_DEVICES: GPU_DEVICE_ORDINAL: HIP_VISIBLE_DEVICES: HSA_OVERRIDE_GFX_VERSION: HTTPS_PROXY: HTTP_PROXY: LLAMA_ARG_FIT: LLAMA_ARG_FIT_TARGET: NO_PROXY: OLLAMA_CONTEXT_LENGTH:0 OLLAMA_CREATE_REMOTE:false OLLAMA_DEBUG:INFO OLLAMA_DEBUG_LOG_REQUESTS:false OLLAMA_EDITOR: OLLAMA_FLASH_ATTENTION:true OLLAMA_GO_TEMPLATE:true OLLAMA_GPU_OVERHEAD:0 OLLAMA_HOST:http://127.0.0.1:40797 OLLAMA_IGPU_ENABLE: OLLAMA_KEEP_ALIVE:30m0s OLLAMA_KV_CACHE_TYPE: OLLAMA_LLM_LIBRARY: OLLAMA_LOAD_TIMEOUT:5m0s OLLAMA_MAX_LOADED_MODELS:1 OLLAMA_MAX_QUEUE:512 OLLAMA_MAX_TRANSFER_STREAMS:4 OLLAMA_MODELS:/home/linux/mts-mlops-hw-7/engine/ollama-models OLLAMA_NOHISTORY:false OLLAMA_NOPRUNE:false OLLAMA_NO_CLOUD:false OLLAMA_NUM_PARALLEL:3 OLLAMA_ORIGINS:[http://localhost https://localhost http://localhost:* https://localhost:* http://127.0.0.1 https://127.0.0.1 http://127.0.0.1:* https://127.0.0.1:* http://0.0.0.0 https://0.0.0.0 http://0.0.0.0:* https://0.0.0.0:* app://* file://* tauri://* vscode-webview://* vscode-file://*] OLLAMA_REMOTES:[ollama.com] OLLAMA_SCHED_SPREAD:false OLLAMA_VULKAN:true ROCR_VISIBLE_DEVICES: http_proxy: https_proxy: no_proxy:]\"",
+  "llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.",
+  "print_info: n_ctx_train           = 262144",
+  "print_info: n_ctx_orig_yarn       = 262144",
+  "llama_context: n_ctx                 = 12288",
+  "llama_context: n_ctx_seq             = 4096",
+  "llama_context: n_ctx_seq (4096) < n_ctx_train (262144) -- the full capacity of the model will not be utilized",
+  "llama_kv_cache:        CPU KV buffer size =   144.00 MiB",
+  "cmn  common_init_: KV cache shifting is not supported for this context, disabling KV cache shifting",
+  "srv    load_model: initializing, n_slots = 3, n_ctx_slot = 4096, kv_unified = 'false'",
+  "slot   load_model: id  0 | task -1 | new slot, n_ctx = 4096",
+  "slot   load_model: id  1 | task -1 | new slot, n_ctx = 4096",
+  "slot   load_model: id  2 | task -1 | new slot, n_ctx = 4096",
+  "slot   operator(): id  0 | task 0 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 20",
+  "slot   operator(): id  1 | task 34 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 102",
+  "slot   operator(): id  2 | task 164 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2244",
+  "slot   operator(): id  0 | task 296 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 103",
+  "slot   operator(): id  1 | task 810 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  2 | task 811 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  0 | task 941 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  1 | task 942 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  2 | task 943 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  0 | task 1073 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 102",
+  "slot   operator(): id  1 | task 1203 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2244",
+  "slot   operator(): id  2 | task 1335 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 103",
+  "slot   operator(): id  0 | task 1849 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  1 | task 1850 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  0 | task 1981 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  1 | task 1982 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  2 | task 1980 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  0 | task 2112 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 102",
+  "slot   operator(): id  1 | task 2242 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2244",
+  "slot   operator(): id  2 | task 2374 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 103",
+  "slot   operator(): id  0 | task 2888 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  1 | task 2889 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  0 | task 3020 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  1 | task 3021 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  2 | task 3019 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  0 | task 3151 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 102",
+  "slot   operator(): id  1 | task 3281 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2244",
+  "slot   operator(): id  2 | task 3413 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 103",
+  "slot   operator(): id  0 | task 3928 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  1 | task 3927 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  0 | task 4059 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  1 | task 4060 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  2 | task 4058 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  0 | task 4190 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 102",
+  "slot   operator(): id  1 | task 4320 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2244",
+  "slot   operator(): id  2 | task 4452 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 103",
+  "slot   operator(): id  0 | task 4966 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  1 | task 4967 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  0 | task 5098 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  1 | task 5099 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  2 | task 5097 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104"
+ ],
+ "interleaved": true,
+ "session": ""
+}

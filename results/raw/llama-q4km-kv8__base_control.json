@@ -1,0 +1,157 @@
+{
+ "row": "llama-q4km-kv8",
+ "row_title": "llama-server, Q4_K_M, KV q8_0",
+ "cell": "base_control",
+ "engine": "llama-server",
+ "engine_version": "unknown",
+ "model": "Qwen3.5-2B-Q4_K_M.gguf",
+ "model_bytes": 1280835840,
+ "server_args": [
+  "-c",
+  "12288",
+  "-np",
+  "3",
+  "-t",
+  "8",
+  "-b",
+  "2048",
+  "-ub",
+  "512",
+  "-fa",
+  "on",
+  "-ctk",
+  "q8_0",
+  "-ctv",
+  "q8_0"
+ ],
+ "prompt_file": "short.txt",
+ "prompt_tokens": 95,
+ "n_predict": 128,
+ "concurrency": 1,
+ "cache_prompt": false,
+ "started_at": "2026-11-26T11:53:17+00:00",
+ "reps": 5,
+ "attempts": 5,
+ "rss": {
+  "before_kb": {
+   "VmRSS": 2066152,
+   "VmHWM": 2066152,
+   "VmSize": 3053680
+  },
+  "after_kb": {
+   "VmRSS": 2156224,
+   "VmHWM": 2156224,
+   "VmSize": 3137776
+  }
+ },
+ "samples": [
+  {
+   "rep": 0,
+   "requests": [
+    {
+     "ttft_s": 0.987152375979349,
+     "total_s": 8.714425181999104,
+     "output_tokens": 128,
+     "prompt_tokens": 95,
+     "text": "Do not use the word 'summarise' or 'summarise' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'sumsummarises' or 'summarises'.\nDo not use the word 'summarise' or 'sumsummarises' or 'summarises'.\nDo not use the word 'summarise' or",
+     "server_prompt_ms": 974.605,
+     "server_predict_ms": 7726.638,
+     "started_at": 221290.883046967,
+     "finished_at": 221299.597472149
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.6704245406382772,
+    "max": 6.478182672862485,
+    "n": 34
+   }
+  },
+  {
+   "rep": 1,
+   "requests": [
+    {
+     "ttft_s": 1.0343315259960946,
+     "total_s": 8.581836160999956,
+     "output_tokens": 128,
+     "prompt_tokens": 95,
+     "text": "Do not use the word 'summarise' or 'summarise' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'sumsummarises' or 'summarises'.\nDo not use the word 'summarise' or 'sumsummarises' or 'summarises'.\nDo not use the word 'summarise' or",
+     "server_prompt_ms": 1025.572,
+     "server_predict_ms": 7546.825,
+     "started_at": 221301.911475697,
+     "finished_at": 221310.493311858
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.5579618155526258,
+    "max": 6.8738783009118665,
+    "n": 34
+   }
+  },
+  {
+   "rep": 2,
+   "requests": [
+    {
+     "ttft_s": 1.2348567029985134,
+     "total_s": 9.065879621979548,
+     "output_tokens": 128,
+     "prompt_tokens": 95,
+     "text": "Do not use the word 'summarise' or 'summarise' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'sumsummarises' or 'summarises'.\nDo not use the word 'summarise' or 'sumsummarises' or 'summarises'.\nDo not use the word 'summarise' or",
+     "server_prompt_ms": 1232.662,
+     "server_predict_ms": 7830.316,
+     "started_at": 221312.806918373,
+     "finished_at": 221321.872797995
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.42337894747546,
+    "max": 3.986937707708635,
+    "n": 36
+   }
+  },
+  {
+   "rep": 3,
+   "requests": [
+    {
+     "ttft_s": 1.0594752400065772,
+     "total_s": 8.48446384302224,
+     "output_tokens": 128,
+     "prompt_tokens": 95,
+     "text": "Do not use the word 'summarise' or 'summarise' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'sumsummarises' or 'summarises'.\nDo not use the word 'summarise' or 'sumsummarises' or 'summarises'.\nDo not use the word 'summarise' or",
+     "server_prompt_ms": 1055.516,
+     "server_predict_ms": 7425.809,
+     "started_at": 221324.186662748,
+     "finished_at": 221332.671126591
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.4813519877756665,
+    "max": 5.481550635176009,
+    "n": 34
+   }
+  },
+  {
+   "rep": 4,
+   "requests": [
+    {
+     "ttft_s": 1.024874244001694,
+     "total_s": 9.74602584799868,
+     "output_tokens": 128,
+     "prompt_tokens": 95,
+     "text": "Do not use the word 'summarise' or 'summarise' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'sumsummarises' or 'summarises'.\nDo not use the word 'summarise' or 'sumsummarises' or 'summarises'.\nDo not use the word 'summarise' or",
+     "server_prompt_ms": 1021.871,
+     "server_predict_ms": 8719.22,
+     "started_at": 221334.984023049,
+     "finished_at": 221344.730048897
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.7709430624357108,
+    "max": 7.375792742029559,
+    "n": 38
+   }
+  }
+ ],
+ "server_log": [
+  "0.03.351.644 I srv    load_model: initializing, n_slots = 3, n_ctx_slot = 4096, kv_unified = 'false'"
+ ]
+}

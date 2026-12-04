@@ -1,0 +1,153 @@
+{
+ "row": "llama-q8km",
+ "row_title": "llama-server, Q8_0, KV f16",
+ "cell": "base_control",
+ "engine": "llama-server",
+ "engine_version": "unknown",
+ "model": "Qwen3.5-2B-Q8_0.gguf",
+ "model_bytes": 2012012800,
+ "server_args": [
+  "-c",
+  "12288",
+  "-np",
+  "3",
+  "-t",
+  "8",
+  "-b",
+  "2048",
+  "-ub",
+  "512",
+  "-fa",
+  "on"
+ ],
+ "prompt_file": "short.txt",
+ "prompt_tokens": 95,
+ "n_predict": 128,
+ "concurrency": 1,
+ "cache_prompt": false,
+ "started_at": "2026-11-26T12:33:30+00:00",
+ "reps": 5,
+ "attempts": 5,
+ "rss": {
+  "before_kb": {
+   "VmRSS": 2328788,
+   "VmHWM": 2328788,
+   "VmSize": 3329672
+  },
+  "after_kb": {
+   "VmRSS": 2423776,
+   "VmHWM": 2423776,
+   "VmSize": 3414712
+  }
+ },
+ "samples": [
+  {
+   "rep": 0,
+   "requests": [
+    {
+     "ttft_s": 2.27124174599885,
+     "total_s": 20.388319994002813,
+     "output_tokens": 128,
+     "prompt_tokens": 95,
+     "text": "Do not use any special characters like *, #, or !.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** Why does a hash table with open addressing degrade faster than one with chaining when the load factor passes 0.7?\n    *   **Constraints:**\n        *   Answer in full sentences.\n        *   Walk through the mechanics of probing.\n        *   Give at least three distinct effects that make the degradation visible in practice.\n        *   Do not use bullet points.\n        *   Do not summarize.\n        *   Do",
+     "server_prompt_ms": 2262.3,
+     "server_predict_ms": 18116.051,
+     "started_at": 223706.117858245,
+     "finished_at": 223726.506178239
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.305721222275104,
+    "max": 5.440664031089215,
+    "n": 80
+   }
+  },
+  {
+   "rep": 1,
+   "requests": [
+    {
+     "ttft_s": 2.034877881000284,
+     "total_s": 15.687627274019178,
+     "output_tokens": 128,
+     "prompt_tokens": 95,
+     "text": "Do not use any special characters like *, #, or !.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** Why does a hash table with open addressing degrade faster than one with chaining when the load factor passes 0.7?\n    *   **Constraints:**\n        *   Answer in full sentences.\n        *   Walk through the mechanics of probing.\n        *   Give at least three distinct effects that make the degradation visible in practice.\n        *   Do not use bullet points.\n        *   Do not summarize.\n        *   Do",
+     "server_prompt_ms": 2024.853,
+     "server_predict_ms": 13651.991,
+     "started_at": 223728.816499802,
+     "finished_at": 223744.504127076
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.344331831669136,
+    "max": 8.803593863225004,
+    "n": 62
+   }
+  },
+  {
+   "rep": 2,
+   "requests": [
+    {
+     "ttft_s": 2.7139739600243047,
+     "total_s": 24.004340518004028,
+     "output_tokens": 128,
+     "prompt_tokens": 95,
+     "text": "Do not use any special characters like *, #, or !.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** Why does a hash table with open addressing degrade faster than one with chaining when the load factor passes 0.7?\n    *   **Constraints:**\n        *   Answer in full sentences.\n        *   Walk through the mechanics of probing.\n        *   Give at least three distinct effects that make the degradation visible in practice.\n        *   Do not use bullet points.\n        *   Do not summarize.\n        *   Do",
+     "server_prompt_ms": 2711.995,
+     "server_predict_ms": 21289.633,
+     "started_at": 223746.815191599,
+     "finished_at": 223770.819532117
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.3666718280970478,
+    "max": 9.333172893872705,
+    "n": 94
+   }
+  },
+  {
+   "rep": 3,
+   "requests": [
+    {
+     "ttft_s": 2.2498866980022285,
+     "total_s": 21.69902963200002,
+     "output_tokens": 128,
+     "prompt_tokens": 95,
+     "text": "Do not use any special characters like *, #, or !.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** Why does a hash table with open addressing degrade faster than one with chaining when the load factor passes 0.7?\n    *   **Constraints:**\n        *   Answer in full sentences.\n        *   Walk through the mechanics of probing.\n        *   Give at least three distinct effects that make the degradation visible in practice.\n        *   Do not use bullet points.\n        *   Do not summarize.\n        *   Do",
+     "server_prompt_ms": 2247.218,
+     "server_predict_ms": 19448.424,
+     "started_at": 223773.13786367,
+     "finished_at": 223794.836893302
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.2698299033331655,
+    "max": 5.891598314943824,
+    "n": 85
+   }
+  },
+  {
+   "rep": 4,
+   "requests": [
+    {
+     "ttft_s": 2.161296520003816,
+     "total_s": 18.993733703013277,
+     "output_tokens": 128,
+     "prompt_tokens": 95,
+     "text": "Do not use any special characters like *, #, or !.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** Why does a hash table with open addressing degrade faster than one with chaining when the load factor passes 0.7?\n    *   **Constraints:**\n        *   Answer in full sentences.\n        *   Walk through the mechanics of probing.\n        *   Give at least three distinct effects that make the degradation visible in practice.\n        *   Do not use bullet points.\n        *   Do not summarize.\n        *   Do",
+     "server_prompt_ms": 2159.257,
+     "server_predict_ms": 16830.912,
+     "started_at": 223797.153278369,
+     "finished_at": 223816.147012072
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.4498926302517103,
+    "max": 5.908050062862183,
+    "n": 75
+   }
+  }
+ ],
+ "server_log": [
+  "0.02.243.796 I srv    load_model: initializing, n_slots = 3, n_ctx_slot = 4096, kv_unified = 'false'"
+ ]
+}

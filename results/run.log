@@ -1,0 +1,70 @@
+[14:22:55] interleaved llama-q4km: base,long_in,long_out,conc_2,conc_3
+[14:22:55] llama-q4km / interleaved
+[14:38:09] wrote /home/linux/mts-mlops-hw-7/results/raw/llama-q4km__base.json
+[14:38:09] wrote /home/linux/mts-mlops-hw-7/results/raw/llama-q4km__long_in.json
+[14:38:09] wrote /home/linux/mts-mlops-hw-7/results/raw/llama-q4km__long_out.json
+[14:38:09] wrote /home/linux/mts-mlops-hw-7/results/raw/llama-q4km__conc_2.json
+[14:38:09] wrote /home/linux/mts-mlops-hw-7/results/raw/llama-q4km__conc_3.json
+[14:38:10] run  llama-q4km / long_in_cached
+[14:38:10] llama-q4km / long_in_cached
+[14:39:45] wrote /home/linux/mts-mlops-hw-7/results/raw/llama-q4km__long_in_cached.json
+[14:39:45] run  llama-q4km / base_control
+[14:39:45] llama-q4km / base_control
+[14:41:07] wrote /home/linux/mts-mlops-hw-7/results/raw/llama-q4km__base_control.json
+[14:41:07] interleaved llama-q4km-kv8: base,long_in,long_out,conc_2,conc_3
+[14:41:07] llama-q4km-kv8 / interleaved
+[14:51:50] wrote /home/linux/mts-mlops-hw-7/results/raw/llama-q4km-kv8__base.json
+[14:51:50] wrote /home/linux/mts-mlops-hw-7/results/raw/llama-q4km-kv8__long_in.json
+[14:51:50] wrote /home/linux/mts-mlops-hw-7/results/raw/llama-q4km-kv8__long_out.json
+[14:51:50] wrote /home/linux/mts-mlops-hw-7/results/raw/llama-q4km-kv8__conc_2.json
+[14:51:50] wrote /home/linux/mts-mlops-hw-7/results/raw/llama-q4km-kv8__conc_3.json
+[14:51:50] run  llama-q4km-kv8 / long_in_cached
+[14:51:50] llama-q4km-kv8 / long_in_cached
+[14:53:17] wrote /home/linux/mts-mlops-hw-7/results/raw/llama-q4km-kv8__long_in_cached.json
+[14:53:17] run  llama-q4km-kv8 / base_control
+[14:53:17] llama-q4km-kv8 / base_control
+[14:54:19] wrote /home/linux/mts-mlops-hw-7/results/raw/llama-q4km-kv8__base_control.json
+[14:54:19] interleaved ollama-q4km: base,long_in,long_out,conc_2,conc_3
+[14:54:19] ollama-q4km / interleaved
+[15:09:08] wrote /home/linux/mts-mlops-hw-7/results/raw/ollama-q4km__base.json
+[15:09:08] wrote /home/linux/mts-mlops-hw-7/results/raw/ollama-q4km__long_in.json
+[15:09:08] wrote /home/linux/mts-mlops-hw-7/results/raw/ollama-q4km__long_out.json
+[15:09:08] wrote /home/linux/mts-mlops-hw-7/results/raw/ollama-q4km__conc_2.json
+[15:09:08] wrote /home/linux/mts-mlops-hw-7/results/raw/ollama-q4km__conc_3.json
+[15:09:08] run  ollama-q4km / long_in_cached
+[15:09:09] ollama-q4km / long_in_cached
+[15:10:52] wrote /home/linux/mts-mlops-hw-7/results/raw/ollama-q4km__long_in_cached.json
+[15:10:52] run  ollama-q4km / base_control
+[15:10:52] ollama-q4km / base_control
+[15:11:56] wrote /home/linux/mts-mlops-hw-7/results/raw/ollama-q4km__base_control.json
+[15:11:56] interleaved llama-q8km: base,long_in,long_out,conc_2,conc_3
+[15:11:56] llama-q8km / interleaved
+[15:31:27] wrote /home/linux/mts-mlops-hw-7/results/raw/llama-q8km__base.json
+[15:31:27] wrote /home/linux/mts-mlops-hw-7/results/raw/llama-q8km__long_in.json
+[15:31:27] wrote /home/linux/mts-mlops-hw-7/results/raw/llama-q8km__long_out.json
+[15:31:27] wrote /home/linux/mts-mlops-hw-7/results/raw/llama-q8km__conc_2.json
+[15:31:27] wrote /home/linux/mts-mlops-hw-7/results/raw/llama-q8km__conc_3.json
+[15:31:27] run  llama-q8km / long_in_cached
+[15:31:27] llama-q8km / long_in_cached
+[15:33:30] wrote /home/linux/mts-mlops-hw-7/results/raw/llama-q8km__long_in_cached.json
+[15:33:30] run  llama-q8km / base_control
+[15:33:30] llama-q8km / base_control
+[15:35:31] wrote /home/linux/mts-mlops-hw-7/results/raw/llama-q8km__base_control.json
+[15:35:31] memory llama-q4km
+idle=2070MB short=2122MB long=2213MB delta_long=90MB -> /home/linux/mts-mlops-hw-7/results/raw/llama-q4km__memory.json
+[15:36:50] memory llama-q4km-kv8
+idle=2004MB short=2054MB long=2146MB delta_long=92MB -> /home/linux/mts-mlops-hw-7/results/raw/llama-q4km-kv8__memory.json
+[15:37:52] memory ollama-q4km
+idle=1617MB short=1669MB long=1814MB delta_long=145MB -> /home/linux/mts-mlops-hw-7/results/raw/ollama-q4km__memory.json
+[15:39:06] memory llama-q8km
+idle=2276MB short=2324MB long=2419MB delta_long=95MB -> /home/linux/mts-mlops-hw-7/results/raw/llama-q8km__memory.json
+wrote /home/linux/mts-mlops-hw-7/results/environment.md
+rows: 28  -> /home/linux/mts-mlops-hw-7/results/table.md, /home/linux/mts-mlops-hw-7/results/table.csv
+[          ok] клиентские замеры совпадают с таймингами движка
+[          ok] длина выхода равна запрошенной
+[          ok] без кеша префилл повторяется каждый раз
+[          ok] с кешем второй повтор пропускает префилл
+[          ok] батчинг повышает суммарную пропускную способность
+
+записей: 28, проблем: 0
+GRID_EXIT=0

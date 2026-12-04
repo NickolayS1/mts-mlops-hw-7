@@ -1,0 +1,158 @@
+{
+ "row": "ollama-q4km",
+ "row_title": "Ollama, Q4_K_M",
+ "cell": "base_control",
+ "engine": "ollama",
+ "engine_version": "0.40.18",
+ "model": "Qwen3.5-2B-Q4_K_M.gguf",
+ "model_bytes": 1280835840,
+ "server_args": [],
+ "prompt_file": "short.txt",
+ "prompt_tokens": 105,
+ "n_predict": 128,
+ "concurrency": 1,
+ "cache_prompt": false,
+ "started_at": "2026-11-26T12:10:52+00:00",
+ "reps": 5,
+ "attempts": 5,
+ "rss": {
+  "before_kb": {
+   "VmRSS": 1656168,
+   "VmHWM": 1656456,
+   "VmSize": 4931164
+  },
+  "after_kb": {
+   "VmRSS": 1881308,
+   "VmHWM": 1881388,
+   "VmSize": 5147972
+  }
+ },
+ "samples": [
+  {
+   "rep": 0,
+   "requests": [
+    {
+     "ttft_s": 1.3265201169997454,
+     "total_s": 9.528061007003998,
+     "output_tokens": 128,
+     "prompt_tokens": 105,
+     "text": "Do not use the word 'probing' in the answer.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** Why does a hash table with open addressing degrade faster than one with chaining when the load factor passes 0.7?\n    *   **Task:** Answer in prose.\n    *   **Constraints:**\n        *   Full sentences.\n        *   Walk through the mechanics of probing (implied by the question, though I must not use the word 'probing').\n        *   Give at least three distinct effects that make the degradation visible",
+     "server_prompt_ms": 1314.643,
+     "server_predict_ms": 8200.708,
+     "started_at": 222344.896904958,
+     "finished_at": 222354.424965965
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.6587500975895666,
+    "max": 6.371284457003565,
+    "n": 37
+   }
+  },
+  {
+   "rep": 1,
+   "requests": [
+    {
+     "ttft_s": 1.287939968984574,
+     "total_s": 9.437833033996867,
+     "output_tokens": 128,
+     "prompt_tokens": 105,
+     "text": "Do not use the word 'probing' more than 3 times.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Task:** Answer a specific question about data structures (hash tables with open addressing vs. chaining) regarding load factor degradation.\n    *   **Question:** Why does a hash table with open addressing degrade faster than one with chaining when the load factor passes 0.7?\n    *   **Constraints:**\n        *   Answer in full sentences.\n        *   Walk through the mechanics of probing.\n        *   Give at least three distinct effects",
+     "server_prompt_ms": 1273.619,
+     "server_predict_ms": 8149.002,
+     "started_at": 222356.737970332,
+     "finished_at": 222366.175803366
+    }
+   ],
+   "foreign_load": {
+    "mean": 2.0158608371091744,
+    "max": 7.45436781890273,
+    "n": 37
+   }
+  },
+  {
+   "rep": 2,
+   "requests": [
+    {
+     "ttft_s": 1.2675062060006894,
+     "total_s": 9.314908675994957,
+     "output_tokens": 128,
+     "prompt_tokens": 105,
+     "text": "Do not use the word 'probing' in the answer.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** Why does a hash table with open addressing degrade faster than one with chaining when the load factor passes 0.7?\n    *   **Task:** Answer in prose.\n    *   **Constraints:**\n        *   Full sentences.\n        *   Walk through the mechanics of probing (implied by the question, though I must not use the word 'probing' in the answer).\n        *   Give at least three distinct effects that",
+     "server_prompt_ms": 1254.163,
+     "server_predict_ms": 8046.458,
+     "started_at": 222368.486688624,
+     "finished_at": 222377.8015973
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.8301693109280859,
+    "max": 7.350860249057758,
+    "n": 37
+   }
+  },
+  {
+   "rep": 3,
+   "requests": [
+    {
+     "ttft_s": 1.2572102419799194,
+     "total_s": 9.042553145001875,
+     "output_tokens": 128,
+     "prompt_tokens": 105,
+     "text": "Do not use the word 'probing' more than 3 times.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Task:** Answer a specific question about data structures (hash tables with open addressing vs. chaining) regarding load factor degradation.\n    *   **Question:** Why does a hash table with open addressing degrade faster than one with chaining when the load factor passes 0.7?\n    *   **Constraints:**\n        *   Answer in full sentences.\n        *   Walk through the mechanics of probing.\n        *   Give at least three distinct effects",
+     "server_prompt_ms": 1242.146,
+     "server_predict_ms": 7784.525,
+     "started_at": 222380.114418178,
+     "finished_at": 222389.156971323
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.4494663304168984,
+    "max": 4.416123020665624,
+    "n": 35
+   }
+  },
+  {
+   "rep": 4,
+   "requests": [
+    {
+     "ttft_s": 1.2304165700043086,
+     "total_s": 9.587332632014295,
+     "output_tokens": 128,
+     "prompt_tokens": 105,
+     "text": "Do not use the word 'probing' more than 3 times.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Task:** Answer a specific question about data structures (hash tables with open addressing vs. chaining) regarding load factor degradation.\n    *   **Question:** Why does a hash table with open addressing degrade faster than one with chaining when the load factor passes 0.7?\n    *   **Constraints:**\n        *   Answer in full sentences.\n        *   Walk through the mechanics of probing.\n        *   Give at least three distinct effects",
+     "server_prompt_ms": 1216.171,
+     "server_predict_ms": 8355.802,
+     "started_at": 222391.47510267,
+     "finished_at": 222401.062435302
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.706785259091425,
+    "max": 8.439518830118596,
+    "n": 38
+   }
+  }
+ ],
+ "server_log": [
+  "time=2026-11-26T15:10:52.232+03:00 level=INFO source=routes.go:2484 msg=\"server config\" env=\"map[CUDA_VISIBLE_DEVICES: GGML_VK_VISIBLE_DEVICES: GPU_DEVICE_ORDINAL: HIP_VISIBLE_DEVICES: HSA_OVERRIDE_GFX_VERSION: HTTPS_PROXY: HTTP_PROXY: LLAMA_ARG_FIT: LLAMA_ARG_FIT_TARGET: NO_PROXY: OLLAMA_CONTEXT_LENGTH:0 OLLAMA_CREATE_REMOTE:false OLLAMA_DEBUG:INFO OLLAMA_DEBUG_LOG_REQUESTS:false OLLAMA_EDITOR: OLLAMA_FLASH_ATTENTION:true OLLAMA_GO_TEMPLATE:true OLLAMA_GPU_OVERHEAD:0 OLLAMA_HOST:http://127.0.0.1:49101 OLLAMA_IGPU_ENABLE: OLLAMA_KEEP_ALIVE:30m0s OLLAMA_KV_CACHE_TYPE: OLLAMA_LLM_LIBRARY: OLLAMA_LOAD_TIMEOUT:5m0s OLLAMA_MAX_LOADED_MODELS:1 OLLAMA_MAX_QUEUE:512 OLLAMA_MAX_TRANSFER_STREAMS:4 OLLAMA_MODELS:/home/linux/mts-mlops-hw-7/engine/ollama-models OLLAMA_NOHISTORY:false OLLAMA_NOPRUNE:false OLLAMA_NO_CLOUD:false OLLAMA_NUM_PARALLEL:3 OLLAMA_ORIGINS:[http://localhost https://localhost http://localhost:* https://localhost:* http://127.0.0.1 https://127.0.0.1 http://127.0.0.1:* https://127.0.0.1:* http://0.0.0.0 https://0.0.0.0 http://0.0.0.0:* https://0.0.0.0:* app://* file://* tauri://* vscode-webview://* vscode-file://*] OLLAMA_REMOTES:[ollama.com] OLLAMA_SCHED_SPREAD:false OLLAMA_VULKAN:true ROCR_VISIBLE_DEVICES: http_proxy: https_proxy: no_proxy:]\"",
+  "llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.",
+  "print_info: n_ctx_train           = 262144",
+  "print_info: n_ctx_orig_yarn       = 262144",
+  "llama_context: n_ctx                 = 12288",
+  "llama_context: n_ctx_seq             = 4096",
+  "llama_context: n_ctx_seq (4096) < n_ctx_train (262144) -- the full capacity of the model will not be utilized",
+  "llama_kv_cache:        CPU KV buffer size =   144.00 MiB",
+  "cmn  common_init_: KV cache shifting is not supported for this context, disabling KV cache shifting",
+  "srv    load_model: initializing, n_slots = 3, n_ctx_slot = 4096, kv_unified = 'false'",
+  "slot   load_model: id  0 | task -1 | new slot, n_ctx = 4096",
+  "slot   load_model: id  1 | task -1 | new slot, n_ctx = 4096",
+  "slot   load_model: id  2 | task -1 | new slot, n_ctx = 4096",
+  "slot   operator(): id  0 | task 0 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 22",
+  "slot   operator(): id  1 | task 34 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 105",
+  "slot   operator(): id  2 | task 164 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 105",
+  "slot   operator(): id  0 | task 294 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 105",
+  "slot   operator(): id  1 | task 424 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 105",
+  "slot   operator(): id  2 | task 554 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 105"
+ ]
+}

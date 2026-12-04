@@ -1,0 +1,8 @@
+load_backend: loaded RPC backend from /home/linux/mts-mlops-hw-7/engine/llama-b12720/libggml-rpc.so
+load_backend: loaded CPU backend from /home/linux/mts-mlops-hw-7/engine/llama-b12720/libggml-cpu-icelake.so
+| model                          |       size |     params | backend    | threads |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | ------: | --------------: | -------------------: |
+| qwen35 2B Q4_K - Medium        |   1.18 GiB |     1.88 B | CPU        |       8 |            pp64 |        53.70 ± 10.94 |
+| qwen35 2B Q4_K - Medium        |   1.18 GiB |     1.88 B | CPU        |       8 |            tg32 |          9.15 ± 1.79 |
+
+build: 33aeb17f8 (12720)

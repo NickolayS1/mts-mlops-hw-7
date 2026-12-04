@@ -1,0 +1,32 @@
+{
+ "row": "ollama-q4km",
+ "row_title": "Ollama, Q4_K_M",
+ "engine": "ollama",
+ "engine_version": "0.40.18",
+ "model": "Qwen3.5-2B-Q4_K_M.gguf",
+ "model_bytes": 1280835840,
+ "server_args": [],
+ "n_ctx_total": 12288,
+ "n_slots": 3,
+ "snapshots": {
+  "idle": {
+   "VmRSS": 1655524,
+   "VmHWM": 1657240,
+   "VmSize": 4857376
+  },
+  "short": {
+   "VmRSS": 1708740,
+   "VmHWM": 1710456,
+   "VmSize": 4902100
+  },
+  "long": {
+   "VmRSS": 1857444,
+   "VmHWM": 1858912,
+   "VmSize": 4975072
+  }
+ },
+ "delta_short_mb": 51.96875,
+ "delta_long_mb": 145.21875,
+ "short_prompt_tokens": 95,
+ "long_prompt_tokens": 2236
+}

@@ -1,0 +1,51 @@
+[21:39:31] круг 1 / llama-q4km
+[21:40:10] круг 1 / llama-q4km-kv8
+[21:40:33] круг 1 / ollama-q4km
+[21:40:56] круг 1 / llama-q8km
+[21:41:22] круг 2 / llama-q8km
+[21:41:47] круг 2 / ollama-q4km
+[21:42:08] круг 2 / llama-q4km-kv8
+[21:42:29] круг 2 / llama-q4km
+[21:42:50] круг 3 / llama-q4km
+[21:43:11] круг 3 / llama-q4km-kv8
+[21:43:33] круг 3 / ollama-q4km
+[21:43:54] круг 3 / llama-q8km
+[21:44:26] круг 4 / llama-q8km
+[21:44:56] круг 4 / ollama-q4km
+[21:45:17] круг 4 / llama-q4km-kv8
+[21:45:39] круг 4 / llama-q4km
+[21:45:59] круг 5 / llama-q4km
+[21:46:22] круг 5 / llama-q4km-kv8
+[21:46:43] круг 5 / ollama-q4km
+[21:47:06] круг 5 / llama-q8km
+[21:47:33] круг 6 / llama-q8km
+[21:47:59] круг 6 / ollama-q4km
+[21:48:21] круг 6 / llama-q4km-kv8
+[21:48:43] круг 6 / llama-q4km
+[21:49:07] круг 7 / llama-q4km
+[21:49:29] круг 7 / llama-q4km-kv8
+[21:49:50] круг 7 / ollama-q4km
+[21:50:13] круг 7 / llama-q8km
+[21:50:39] круг 8 / llama-q8km
+[21:51:04] круг 8 / ollama-q4km
+[21:51:26] круг 8 / llama-q4km-kv8
+[21:51:50] круг 8 / llama-q4km
+[21:52:11] круг 9 / llama-q4km
+[21:52:32] круг 9 / llama-q4km-kv8
+[21:52:53] круг 9 / ollama-q4km
+[21:53:14] круг 9 / llama-q8km
+[21:53:44] круг 10 / llama-q8km
+[21:54:11] круг 10 / ollama-q4km
+[21:54:33] круг 10 / llama-q4km-kv8
+[21:54:54] круг 10 / llama-q4km
+[21:55:15] круг 11 / llama-q4km
+[21:55:37] круг 11 / llama-q4km-kv8
+[21:55:58] круг 11 / ollama-q4km
+[21:56:19] круг 11 / llama-q8km
+
+ряд                 TTFT мед.  полная мед.  декод ток/с
+llama-q4km               1.51        13.04         10.9
+llama-q4km-kv8           1.46        12.92         11.1
+ollama-q4km              1.59        12.74         11.3
+llama-q8km               2.28        17.62          8.5
+EXIT=0

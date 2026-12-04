@@ -1,0 +1,153 @@
+{
+ "row": "llama-q4km",
+ "row_title": "llama-server, Q4_K_M, KV f16",
+ "cell": "long_in_cached",
+ "engine": "llama-server",
+ "engine_version": "unknown",
+ "model": "Qwen3.5-2B-Q4_K_M.gguf",
+ "model_bytes": 1280835840,
+ "server_args": [
+  "-c",
+  "12288",
+  "-np",
+  "3",
+  "-t",
+  "8",
+  "-b",
+  "2048",
+  "-ub",
+  "512",
+  "-fa",
+  "on"
+ ],
+ "prompt_file": "long.txt",
+ "prompt_tokens": 2236,
+ "n_predict": 128,
+ "concurrency": 1,
+ "cache_prompt": true,
+ "started_at": "2026-11-26T11:38:10+00:00",
+ "reps": 5,
+ "attempts": 5,
+ "rss": {
+  "before_kb": {
+   "VmRSS": 2122344,
+   "VmHWM": 2122344,
+   "VmSize": 3121364
+  },
+  "after_kb": {
+   "VmRSS": 2225944,
+   "VmHWM": 2225944,
+   "VmSize": 3188696
+  }
+ },
+ "samples": [
+  {
+   "rep": 0,
+   "requests": [
+    {
+     "ttft_s": 19.300622504000785,
+     "total_s": 27.155690910003614,
+     "output_tokens": 128,
+     "prompt_tokens": 2236,
+     "text": "Write the review in the first person, as a critical reviewer.\n\n<think>\n\n</think>\n\nThe methodology outlined in this document provides a necessary framework for understanding inference benchmarks, but it fails to address the fundamental issue of reproducibility and the specific nuances of modern LLM execution environments. The primary critique of this approach is the absolute requirement for documenting every single configuration parameter, from the model file and quantisation level to the engine build and thread count. Without these explicit records, a benchmark number becomes an undocumented artifact, rendering it impossible to reproduce or verify. The text correctly identifies that the usual failure in such studies is not a wrong number, but rather",
+     "server_prompt_ms": 19283.268,
+     "server_predict_ms": 7854.123,
+     "started_at": 220382.353116452,
+     "finished_at": 220409.508807362
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.6214467292378272,
+    "max": 9.826285268533127,
+    "n": 107
+   }
+  },
+  {
+   "rep": 1,
+   "requests": [
+    {
+     "ttft_s": 0.14795689898892306,
+     "total_s": 9.008777832990745,
+     "output_tokens": 128,
+     "prompt_tokens": 2236,
+     "text": "Write the review in the first person, as a critical reviewer.\n\n<think>\n\n</think>\n\nThe methodology outlined in this document provides a necessary framework for understanding inference benchmarks, but it fails to address the fundamental issue of reproducibility and the specific nuances of modern LLM execution environments. The primary critique of this approach is the absolute requirement for documenting every single configuration parameter, from the model file and quantisation level to the engine build and thread count. Without these explicit records, a benchmark number becomes an undocumented artifact, rendering it impossible to reproduce or verify. The text correctly identifies that the usual failure in such studies is not a wrong number, but rather",
+     "server_prompt_ms": 138.695,
+     "server_predict_ms": 8860.723,
+     "started_at": 220411.822929798,
+     "finished_at": 220420.831707631
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.5341989139946042,
+    "max": 4.476233367396936,
+    "n": 35
+   }
+  },
+  {
+   "rep": 2,
+   "requests": [
+    {
+     "ttft_s": 0.1332427620072849,
+     "total_s": 9.039837021002313,
+     "output_tokens": 128,
+     "prompt_tokens": 2236,
+     "text": "Write the review in the first person, as a critical reviewer.\n\n<think>\n\n</think>\n\nThe methodology outlined in this document provides a necessary framework for understanding inference benchmarks, but it fails to address the fundamental issue of reproducibility and the specific nuances of modern LLM execution environments. The primary critique of this approach is the absolute requirement for documenting every single configuration parameter, from the model file and quantisation level to the engine build and thread count. Without these explicit records, a benchmark number becomes an undocumented artifact, rendering it impossible to reproduce or verify. The text correctly identifies that the usual failure in such studies is not a wrong number, but rather",
+     "server_prompt_ms": 124.642,
+     "server_predict_ms": 8904.206,
+     "started_at": 220423.146236521,
+     "finished_at": 220432.186073542
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.8070025258282587,
+    "max": 5.907812019381247,
+    "n": 36
+   }
+  },
+  {
+   "rep": 3,
+   "requests": [
+    {
+     "ttft_s": 0.23956763499882072,
+     "total_s": 19.657614204013953,
+     "output_tokens": 128,
+     "prompt_tokens": 2236,
+     "text": "Write the review in the first person, as a critical reviewer.\n\n<think>\n\n</think>\n\nThe methodology outlined in this document provides a necessary framework for understanding inference benchmarks, but it fails to address the fundamental issue of reproducibility and the specific nuances of modern LLM execution environments. The primary critique of this approach is the absolute requirement for documenting every single configuration parameter, from the model file and quantisation level to the engine build and thread count. Without these explicit records, a benchmark number becomes an undocumented artifact, rendering it impossible to reproduce or verify. The text correctly identifies that the usual failure in such studies is not a wrong number, but rather",
+     "server_prompt_ms": 232.359,
+     "server_predict_ms": 19416.171,
+     "started_at": 220434.502112944,
+     "finished_at": 220454.159727148
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.3694000561701878,
+    "max": 7.737520285075271,
+    "n": 77
+   }
+  },
+  {
+   "rep": 4,
+   "requests": [
+    {
+     "ttft_s": 0.30632678300025873,
+     "total_s": 13.537879960000282,
+     "output_tokens": 128,
+     "prompt_tokens": 2236,
+     "text": "Write the review in the first person, as a critical reviewer.\n\n<think>\n\n</think>\n\nThe methodology outlined in this document provides a necessary framework for understanding inference benchmarks, but it fails to address the fundamental issue of reproducibility and the specific nuances of modern LLM execution environments. The primary critique of this approach is the absolute requirement for documenting every single configuration parameter, from the model file and quantisation level to the engine build and thread count. Without these explicit records, a benchmark number becomes an undocumented artifact, rendering it impossible to reproduce or verify. The text correctly identifies that the usual failure in such studies is not a wrong number, but rather",
+     "server_prompt_ms": 299.554,
+     "server_predict_ms": 13229.2,
+     "started_at": 220456.472640762,
+     "finished_at": 220470.010520722
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.596958234449987,
+    "max": 8.425024459688641,
+    "n": 53
+   }
+  }
+ ],
+ "server_log": [
+  "0.02.782.096 I srv    load_model: initializing, n_slots = 3, n_ctx_slot = 4096, kv_unified = 'false'"
+ ]
+}

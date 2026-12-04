@@ -1,0 +1,214 @@
+{
+ "row": "llama-q4km-kv8",
+ "row_title": "llama-server, Q4_K_M, KV q8_0",
+ "cell": "conc_2",
+ "engine": "llama-server",
+ "engine_version": "unknown",
+ "model": "Qwen3.5-2B-Q4_K_M.gguf",
+ "model_bytes": 1280835840,
+ "server_args": [
+  "-c",
+  "12288",
+  "-np",
+  "3",
+  "-t",
+  "8",
+  "-b",
+  "2048",
+  "-ub",
+  "512",
+  "-fa",
+  "on",
+  "-ctk",
+  "q8_0",
+  "-ctv",
+  "q8_0"
+ ],
+ "prompt_file": "short.txt",
+ "prompt_tokens": 95,
+ "n_predict": 128,
+ "concurrency": 2,
+ "cache_prompt": false,
+ "started_at": "2026-11-26T11:41:07+00:00",
+ "reps": 5,
+ "attempts": 5,
+ "rss": {
+  "before_kb": {
+   "VmRSS": 2370924,
+   "VmHWM": 2415056,
+   "VmSize": 3312924
+  },
+  "after_kb": {
+   "VmRSS": 2390636,
+   "VmHWM": 2415056,
+   "VmSize": 3332652
+  }
+ },
+ "samples": [
+  {
+   "rep": 0,
+   "requests": [
+    {
+     "ttft_s": 1.9559173060115427,
+     "total_s": 14.9549794930208,
+     "output_tokens": 128,
+     "prompt_tokens": 95,
+     "text": "Do not use the word 'probing' more than 3 times.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** Why does a hash table with open addressing degrade faster than one with chaining when the load factor passes 0.7?\n    *   **Constraints:**\n        *   Answer in full sentences.\n        *   Walk through the mechanics of probing.\n        *   Give at least three distinct effects that make the degradation visible in practice.\n        *   Do not use bullet points.\n        *   Do not summarize (don't just",
+     "server_prompt_ms": 1946.703,
+     "server_predict_ms": 12998.365,
+     "started_at": 220639.772010303,
+     "finished_at": 220654.726989796
+    },
+    {
+     "ttft_s": 1.9576006039860658,
+     "total_s": 14.95731480899849,
+     "output_tokens": 128,
+     "prompt_tokens": 95,
+     "text": "Do not use the word 'probing' in the answer.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** Why does a hash table with open addressing degrade faster than one with chaining when the load factor passes 0.7?\n    *   **Constraints:**\n        *   Answer in full sentences.\n        *   Walk through the mechanics of probing (implied by the question, though I must avoid using the word 'probing' in the answer).\n        *   Give at least three distinct effects that make the degradation visible in practice.\n       ",
+     "server_prompt_ms": 1947.807,
+     "server_predict_ms": 12999.183,
+     "started_at": 220639.771392833,
+     "finished_at": 220654.728707642
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.7174247291675357,
+    "max": 6.879686637029243,
+    "n": 58
+   }
+  },
+  {
+   "rep": 1,
+   "requests": [
+    {
+     "ttft_s": 1.9814627430168912,
+     "total_s": 18.001963726012036,
+     "output_tokens": 128,
+     "prompt_tokens": 95,
+     "text": "Do not use the word 'summarise' or 'summarise' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'sumsummarises' or 'summarises'.\nDo not use the word 'summarise' or 'sumsummarises' or 'summarises'.\nDo not use the word 'summarise' or",
+     "server_prompt_ms": 1977.579,
+     "server_predict_ms": 16019.937,
+     "started_at": 220761.139220666,
+     "finished_at": 220779.141184392
+    },
+    {
+     "ttft_s": 1.9830488309962675,
+     "total_s": 18.006702856975608,
+     "output_tokens": 128,
+     "prompt_tokens": 95,
+     "text": "Do not use the word 'summarise' or 'summarise' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'sumsummarises' or 'summarises'.\nDo not use the word 'summarise' or 'sumsummarises' or 'summarises'.\nDo not use the word 'summarise' or",
+     "server_prompt_ms": 1978.385,
+     "server_predict_ms": 16021.707,
+     "started_at": 220761.138198794,
+     "finished_at": 220779.144901651
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.5022832926081913,
+    "max": 5.482377992901876,
+    "n": 70
+   }
+  },
+  {
+   "rep": 2,
+   "requests": [
+    {
+     "ttft_s": 2.3260368109913543,
+     "total_s": 19.920419657981256,
+     "output_tokens": 128,
+     "prompt_tokens": 95,
+     "text": "Do not use the word 'summarise' or 'summarise' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'sumsummarises' or 'summarises'.\nDo not use the word 'summarise' or 'sumsummarises' or 'summarises'.\nDo not use the word 'summarise' or",
+     "server_prompt_ms": 1206.58,
+     "server_predict_ms": 17593.684,
+     "started_at": 220899.367716422,
+     "finished_at": 220919.28813608
+    },
+    {
+     "ttft_s": 2.1349822010088246,
+     "total_s": 19.857505027990555,
+     "output_tokens": 128,
+     "prompt_tokens": 95,
+     "text": "Do not use the word 'summarise' or 'summarise' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'sumsummarises' or 'summarises'.\nDo not use the word 'summarise' or 'sumsummarises' or 'summarises'.\nDo not use the word 'summarise' or",
+     "server_prompt_ms": 2121.305,
+     "server_predict_ms": 17723.387,
+     "started_at": 220899.367193343,
+     "finished_at": 220919.224698371
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.621642452905961,
+    "max": 6.8941236347223835,
+    "n": 78
+   }
+  },
+  {
+   "rep": 3,
+   "requests": [
+    {
+     "ttft_s": 2.5003048469952773,
+     "total_s": 17.50754397700075,
+     "output_tokens": 128,
+     "prompt_tokens": 95,
+     "text": "Do not use the word 'summarise' or 'summarise' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'sumsummarises' or 'summarises'.\nDo not use the word 'summarise' or 'sumsummarises' or 'summarises'.\nDo not use the word 'summarise' or",
+     "server_prompt_ms": 2497.436,
+     "server_predict_ms": 15006.54,
+     "started_at": 221033.036030522,
+     "finished_at": 221050.543574499
+    },
+    {
+     "ttft_s": 2.5022960560163483,
+     "total_s": 17.510360841988586,
+     "output_tokens": 128,
+     "prompt_tokens": 95,
+     "text": "Do not use the word 'summarise' or 'summarise' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'sumsummarises' or 'summarises'.\nDo not use the word 'summarise' or 'sumsummarises' or 'summarises'.\nDo not use the word 'summarise' or",
+     "server_prompt_ms": 2498.357,
+     "server_predict_ms": 15007.46,
+     "started_at": 221033.034961,
+     "finished_at": 221050.545321842
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.5782954713264936,
+    "max": 5.429302982413304,
+    "n": 69
+   }
+  },
+  {
+   "rep": 4,
+   "requests": [
+    {
+     "ttft_s": 2.200569300999632,
+     "total_s": 17.32441271498101,
+     "output_tokens": 128,
+     "prompt_tokens": 95,
+     "text": "Do not use the word 'summarise' or 'summarise' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'sumsummarises' or 'summarises'.\nDo not use the word 'summarise' or 'sumsummarises' or 'summarises'.\nDo not use the word 'summarise' or",
+     "server_prompt_ms": 1268.154,
+     "server_predict_ms": 15123.144,
+     "started_at": 221154.426245395,
+     "finished_at": 221171.75065811
+    },
+    {
+     "ttft_s": 1.9771279029955622,
+     "total_s": 17.27579722899827,
+     "output_tokens": 128,
+     "prompt_tokens": 95,
+     "text": "Do not use the word 'summarise' or 'summarise' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'sumsummarises' or 'summarises'.\nDo not use the word 'summarise' or 'sumsummarises' or 'summarises'.\nDo not use the word 'summarise' or",
+     "server_prompt_ms": 1973.626,
+     "server_predict_ms": 15297.992,
+     "started_at": 221154.424510516,
+     "finished_at": 221171.700307745
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.6599475478626304,
+    "max": 4.984529555074705,
+    "n": 68
+   }
+  }
+ ],
+ "server_log": [
+  "0.02.245.081 I srv    load_model: initializing, n_slots = 3, n_ctx_slot = 4096, kv_unified = 'false'"
+ ],
+ "interleaved": true,
+ "session": ""
+}

@@ -1,0 +1,195 @@
+{
+ "row": "ollama-q4km",
+ "row_title": "Ollama, Q4_K_M",
+ "cell": "long_out",
+ "engine": "ollama",
+ "engine_version": "0.40.18",
+ "model": "Qwen3.5-2B-Q4_K_M.gguf",
+ "model_bytes": 1280835840,
+ "server_args": [],
+ "prompt_file": "short.txt",
+ "prompt_tokens": 103,
+ "n_predict": 512,
+ "concurrency": 1,
+ "cache_prompt": false,
+ "started_at": "2026-11-26T11:54:19+00:00",
+ "reps": 5,
+ "attempts": 5,
+ "rss": {
+  "before_kb": {
+   "VmRSS": 2935036,
+   "VmHWM": 2935264,
+   "VmSize": 6111748
+  },
+  "after_kb": {
+   "VmRSS": 2983628,
+   "VmHWM": 2983856,
+   "VmSize": 6159988
+  }
+ },
+ "samples": [
+  {
+   "rep": 0,
+   "requests": [
+    {
+     "ttft_s": 1.5512728329922538,
+     "total_s": 52.484844065998914,
+     "output_tokens": 512,
+     "prompt_tokens": 103,
+     "text": "Do not use the word 'summarise' or 'summarise' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the mechanics of probing, do not use the word 'summarise' or 'sumsummarises' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summarises'.\nDo not use the word 'summarise' or 'summarises' or 'summar",
+     "server_prompt_ms": 1523.89,
+     "server_predict_ms": 50933.189,
+     "started_at": 221468.956990351,
+     "finished_at": 221521.441834417
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.7343225809943366,
+    "max": 7.663619962653062,
+    "n": 206
+   }
+  },
+  {
+   "rep": 1,
+   "requests": [
+    {
+     "ttft_s": 1.552540057018632,
+     "total_s": 62.97968549601501,
+     "output_tokens": 512,
+     "prompt_tokens": 103,
+     "text": "Do not use the word 'probing' more than 3 times.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Task:** Answer a specific question about data structures (hash tables with open addressing vs. chaining) regarding load factor degradation.\n    *   **Question:** Why does a hash table with open addressing degrade faster than one with chaining when the load factor passes 0.7?\n    *   **Constraints:**\n        *   Answer in full sentences.\n        *   Walk through the mechanics of probing.\n        *   Give at least three distinct effects that make the degradation visible in practice.\n        *   Do not use bullet points.\n        *   Do not summarize (keep it detailed).\n        *   Do not stop after the first paragraph (must continue to at least two paragraphs or more).\n        *   Do not use the word 'probing' more than 3 times.\n\n2.  **Deconstruct the Question:**\n    *   **Core Concept:** Open Addressing vs. Chaining performance degradation at high load factors (specifically > 0.7).\n    *   **Mechanism:** Open addressing relies on finding the correct slot via linear probing (or quadratic, etc.). Chaining relies on linked lists.\n    *   **Degradation:** Open addressing becomes slower as collisions increase because the search space shrinks or the number of collisions increases.\n    *   **Key Factors:**\n        1.  Hash collisions (clustering).\n        2.  Search path length (linear probing).\n        3.  Memory fragmentation/Cache efficiency.\n        4.  Insertion/Deletion overhead.\n    *   **Constraint Check:** 'Probing' count limit (max 3).\n\n3.  **Drafting - Paragraph 1: Mechanics of Open Addressing vs. Chaining:**\n    *   Need to explain how open addressing works (hashing + probing) and how chaining works (linked lists).\n    *   Need to explain why open addressing degrades faster.\n    *   *Constraint:* Max 3 'probing' words.\n    *   *Constraint:* No bullet points.\n    *   *Constraint:* Full sentences.\n    *   *Constraint:* No summary at the end.\n    *   *Constraint:* At least two paragraphs.\n\n    *Drafting thought:* Open addressing uses a hash",
+     "server_prompt_ms": 1525.626,
+     "server_predict_ms": 61419.884,
+     "started_at": 221643.54625256,
+     "finished_at": 221706.525938056
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.5542658564619565,
+    "max": 6.863134708986101,
+    "n": 246
+   }
+  },
+  {
+   "rep": 2,
+   "requests": [
+    {
+     "ttft_s": 1.2487998500000685,
+     "total_s": 39.80892222101102,
+     "output_tokens": 512,
+     "prompt_tokens": 103,
+     "text": "Do not use the word 'probing' more than 3 times.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** Why does a hash table with open addressing degrade faster than one with chaining when the load factor passes 0.7?\n    *   **Task:** Answer in prose.\n    *   **Constraints:**\n        *   Full sentences.\n        *   Walk through the mechanics of probing.\n        *   Give at least three distinct effects that make degradation visible in practice.\n        *   Do not use bullet points.\n        *   Do not summarize (keep it detailed).\n        *   Do not stop after the first paragraph (must continue to at least two paragraphs).\n        *   Do not use the word 'probing' more than 3 times.\n\n2.  **Deconstruct the Core Concept:**\n    *   Open Addressing (Open Hashing): Uses a single array, calculates a hash, and checks slots sequentially (linear probing, quadratic probing, etc.) until an empty slot is found.\n    *   Chaining (Linked Hashing): Uses a separate linked list for each bucket. If the bucket is full, the new element is added to the end of the list.\n    *   Load Factor ($\\alpha$): The ratio of elements to the number of slots.\n    *   Degradation: Performance drops (increased search time).\n    *   Threshold: 0.7 is a common benchmark where open addressing performance often starts to suffer significantly compared to chaining.\n\n3.  **Drafting - Paragraph 1: Mechanics of Open Addressing vs. Chaining:**\n    *   Need to explain how open addressing works and why it's sensitive to collisions.\n    *   Need to explain how chaining works and why it's more robust.\n    *   Need to mention the load factor.\n    *   *Constraint Check:* No 'probing' yet (max 3 total).\n    *   *Constraint Check:* Full sentences.\n    *   *Constraint Check:* No bullet points.\n\n    *Drafting thought:* When a hash table uses open addressing, the algorithm attempts to locate a specific key by calculating its hash value and then checking adjacent slots in the array. If the target slot is occupied, the algorithm moves to the next available slot, often following a specific pattern like linear probing or quadratic probing. This process continues until an",
+     "server_prompt_ms": 1220.167,
+     "server_predict_ms": 38559.234,
+     "started_at": 221813.267937828,
+     "finished_at": 221853.076860049
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.8262653907473516,
+    "max": 6.9819319052455935,
+    "n": 156
+   }
+  },
+  {
+   "rep": 3,
+   "requests": [
+    {
+     "ttft_s": 1.6786716979986522,
+     "total_s": 59.953116469987435,
+     "output_tokens": 512,
+     "prompt_tokens": 103,
+     "text": "Do not use the word 'probing' more than 3 times.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** Why does a hash table with open addressing degrade faster than one with chaining when the load factor passes 0.7?\n    *   **Task:** Answer in prose.\n    *   **Constraints:**\n        *   Full sentences.\n        *   Walk through the mechanics of probing.\n        *   Give at least three distinct effects that make degradation visible in practice.\n        *   Do not use bullet points.\n        *   Do not summarize (keep it detailed).\n        *   Do not stop after the first paragraph (must continue to at least two paragraphs).\n        *   Do not use the word 'probing' more than 3 times.\n\n2.  **Deconstruct the Core Concept:**\n    *   Open Addressing (Open Hashing) vs. Chaining (Linked Hashing).\n    *   Load Factor (LF) = $N / M$ (where $N$ is number of elements, $M$ is table size).\n    *   Threshold: 0.7.\n    *   Degradation: Performance drop (search time increases).\n    *   Mechanism: Open addressing relies on finding the exact slot. If collisions occur, the probe sequence fills up.\n    *   Chaining relies on a linked list. If collisions occur, the list grows.\n    *   Why open addressing degrades faster?\n        *   Open addressing requires checking specific slots.\n        *   Chaining allows skipping slots via pointers.\n        *   Open addressing suffers from clustering (primary clustering).\n        *   Open addressing suffers from secondary clustering (secondary clustering).\n        *   Open addressing suffers from the \"worst case\" scenario where the table is full.\n        *   Open addressing requires more memory for the table itself (though both use memory).\n        *   Open addressing requires more memory for the table itself (though both use memory).\n        *   Wait, the question asks why open addressing degrades *faster* than chaining.\n        *   Actually, chaining is often considered more robust against clustering.\n        *   Open addressing degrades faster because of the \"primary clustering\" effect where the table fills up with a specific pattern of collisions, making the search path longer.\n        *   Chaining degrades because",
+     "server_prompt_ms": 1652.669,
+     "server_predict_ms": 58273.702,
+     "started_at": 221962.594019356,
+     "finished_at": 222022.547135826
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.4779325149178986,
+    "max": 11.769895990673024,
+    "n": 235
+   }
+  },
+  {
+   "rep": 4,
+   "requests": [
+    {
+     "ttft_s": 2.2578197279945016,
+     "total_s": 52.74115860598977,
+     "output_tokens": 512,
+     "prompt_tokens": 103,
+     "text": "Do not use the word 'probing' more than 3 times.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** Why does a hash table with open addressing degrade faster than one with chaining when the load factor passes 0.7?\n    *   **Format:** Prose, full sentences, walk through mechanics, give at least three distinct effects.\n    *   **Constraints:**\n        *   No bullet points.\n        *   No summarizing (don't just list points).\n        *   Do not stop after the first paragraph (must continue).\n        *   Do not use the word 'probing' more than 3 times.\n        *   Answer in full sentences.\n\n2.  **Deconstruct the Technical Concept:**\n    *   **Open Addressing (OA):** Uses a single array, calculates a hash, and checks if the slot is empty. If not, it tries the next slot (linear probing, quadratic probing, etc.).\n    *   **Chaining (CA):** Uses a linked list (or similar structure) for each bucket.\n    *   **Load Factor (LF):** The ratio of elements to the number of slots.\n    *   **Degradation:** Performance drops (search time increases).\n    *   **Why OA degrades faster than CA at LF > 0.7?**\n        *   OA requires checking multiple slots.\n        *   Chaining allows direct access to the list head.\n        *   OA has collisions that cause \"clumping\" or \"clustering\" of keys in specific slots.\n        *   OA requires more memory for the array (though both use memory, the overhead of checking slots is higher).\n        *   OA has a higher probability of finding a collision in a single step compared to chaining where the list is already sorted or ordered.\n        *   OA has a higher probability of finding a collision in a single step compared to chaining where the list is already sorted or ordered.\n        *   OA has a higher probability of finding a collision in a single step compared to chaining where the list is already sorted or ordered.\n        *   OA has a higher probability of finding a collision in a single step compared to chaining where the list is already sorted or ordered.\n        *   OA has a higher probability of finding a collision in a single step compared to chaining where the list is already sorted or ordered.\n",
+     "server_prompt_ms": 2229.894,
+     "server_predict_ms": 50477.88,
+     "started_at": 222132.547895199,
+     "finished_at": 222185.289053805
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.6644084303910371,
+    "max": 9.80161169386173,
+    "n": 206
+   }
+  }
+ ],
+ "server_log": [
+  "time=2026-11-26T14:54:20.181+03:00 level=INFO source=routes.go:2484 msg=\"server config\" env=\"map[CUDA_VISIBLE_DEVICES: GGML_VK_VISIBLE_DEVICES: GPU_DEVICE_ORDINAL: HIP_VISIBLE_DEVICES: HSA_OVERRIDE_GFX_VERSION: HTTPS_PROXY: HTTP_PROXY: LLAMA_ARG_FIT: LLAMA_ARG_FIT_TARGET: NO_PROXY: OLLAMA_CONTEXT_LENGTH:0 OLLAMA_CREATE_REMOTE:false OLLAMA_DEBUG:INFO OLLAMA_DEBUG_LOG_REQUESTS:false OLLAMA_EDITOR: OLLAMA_FLASH_ATTENTION:true OLLAMA_GO_TEMPLATE:true OLLAMA_GPU_OVERHEAD:0 OLLAMA_HOST:http://127.0.0.1:40797 OLLAMA_IGPU_ENABLE: OLLAMA_KEEP_ALIVE:30m0s OLLAMA_KV_CACHE_TYPE: OLLAMA_LLM_LIBRARY: OLLAMA_LOAD_TIMEOUT:5m0s OLLAMA_MAX_LOADED_MODELS:1 OLLAMA_MAX_QUEUE:512 OLLAMA_MAX_TRANSFER_STREAMS:4 OLLAMA_MODELS:/home/linux/mts-mlops-hw-7/engine/ollama-models OLLAMA_NOHISTORY:false OLLAMA_NOPRUNE:false OLLAMA_NO_CLOUD:false OLLAMA_NUM_PARALLEL:3 OLLAMA_ORIGINS:[http://localhost https://localhost http://localhost:* https://localhost:* http://127.0.0.1 https://127.0.0.1 http://127.0.0.1:* https://127.0.0.1:* http://0.0.0.0 https://0.0.0.0 http://0.0.0.0:* https://0.0.0.0:* app://* file://* tauri://* vscode-webview://* vscode-file://*] OLLAMA_REMOTES:[ollama.com] OLLAMA_SCHED_SPREAD:false OLLAMA_VULKAN:true ROCR_VISIBLE_DEVICES: http_proxy: https_proxy: no_proxy:]\"",
+  "llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.",
+  "print_info: n_ctx_train           = 262144",
+  "print_info: n_ctx_orig_yarn       = 262144",
+  "llama_context: n_ctx                 = 12288",
+  "llama_context: n_ctx_seq             = 4096",
+  "llama_context: n_ctx_seq (4096) < n_ctx_train (262144) -- the full capacity of the model will not be utilized",
+  "llama_kv_cache:        CPU KV buffer size =   144.00 MiB",
+  "cmn  common_init_: KV cache shifting is not supported for this context, disabling KV cache shifting",
+  "srv    load_model: initializing, n_slots = 3, n_ctx_slot = 4096, kv_unified = 'false'",
+  "slot   load_model: id  0 | task -1 | new slot, n_ctx = 4096",
+  "slot   load_model: id  1 | task -1 | new slot, n_ctx = 4096",
+  "slot   load_model: id  2 | task -1 | new slot, n_ctx = 4096",
+  "slot   operator(): id  0 | task 0 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 20",
+  "slot   operator(): id  1 | task 34 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 102",
+  "slot   operator(): id  2 | task 164 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2244",
+  "slot   operator(): id  0 | task 296 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 103",
+  "slot   operator(): id  1 | task 810 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  2 | task 811 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  0 | task 941 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  1 | task 942 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  2 | task 943 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  0 | task 1073 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 102",
+  "slot   operator(): id  1 | task 1203 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2244",
+  "slot   operator(): id  2 | task 1335 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 103",
+  "slot   operator(): id  0 | task 1849 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  1 | task 1850 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  0 | task 1981 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  1 | task 1982 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  2 | task 1980 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  0 | task 2112 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 102",
+  "slot   operator(): id  1 | task 2242 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2244",
+  "slot   operator(): id  2 | task 2374 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 103",
+  "slot   operator(): id  0 | task 2888 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  1 | task 2889 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  0 | task 3020 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  1 | task 3021 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  2 | task 3019 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  0 | task 3151 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 102",
+  "slot   operator(): id  1 | task 3281 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2244",
+  "slot   operator(): id  2 | task 3413 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 103",
+  "slot   operator(): id  0 | task 3928 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  1 | task 3927 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  0 | task 4059 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  1 | task 4060 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  2 | task 4058 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  0 | task 4190 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 102",
+  "slot   operator(): id  1 | task 4320 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2244",
+  "slot   operator(): id  2 | task 4452 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 103",
+  "slot   operator(): id  0 | task 4966 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  1 | task 4967 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  0 | task 5098 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  1 | task 5099 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104",
+  "slot   operator(): id  2 | task 5097 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 104"
+ ],
+ "interleaved": true,
+ "session": ""
+}

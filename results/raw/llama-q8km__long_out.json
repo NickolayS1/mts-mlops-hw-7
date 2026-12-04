@@ -1,0 +1,155 @@
+{
+ "row": "llama-q8km",
+ "row_title": "llama-server, Q8_0, KV f16",
+ "cell": "long_out",
+ "engine": "llama-server",
+ "engine_version": "unknown",
+ "model": "Qwen3.5-2B-Q8_0.gguf",
+ "model_bytes": 2012012800,
+ "server_args": [
+  "-c",
+  "12288",
+  "-np",
+  "3",
+  "-t",
+  "8",
+  "-b",
+  "2048",
+  "-ub",
+  "512",
+  "-fa",
+  "on"
+ ],
+ "prompt_file": "short.txt",
+ "prompt_tokens": 95,
+ "n_predict": 512,
+ "concurrency": 1,
+ "cache_prompt": false,
+ "started_at": "2026-11-26T12:11:56+00:00",
+ "reps": 5,
+ "attempts": 5,
+ "rss": {
+  "before_kb": {
+   "VmRSS": 2556832,
+   "VmHWM": 2604904,
+   "VmSize": 3505468
+  },
+  "after_kb": {
+   "VmRSS": 2605164,
+   "VmHWM": 2605164,
+   "VmSize": 3553612
+  }
+ },
+ "samples": [
+  {
+   "rep": 0,
+   "requests": [
+    {
+     "ttft_s": 2.1005701209942345,
+     "total_s": 51.215883219003445,
+     "output_tokens": 512,
+     "prompt_tokens": 95,
+     "text": "Do not use any special characters like *, #, or !.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** Why does a hash table with open addressing degrade faster than one with chaining when the load factor passes 0.7?\n    *   **Constraints:**\n        *   Answer in full sentences.\n        *   Walk through the mechanics of probing.\n        *   Give at least three distinct effects that make the degradation visible in practice.\n        *   Do not use bullet points.\n        *   Do not summarize.\n        *   Do not stop after the first paragraph.\n        *   Do not use any special characters like *, #, or !.\n\n2.  **Deconstruct the Topic:**\n    *   **Open Addressing (Probing):** When a hash collision occurs, the algorithm tries the next slot (linear probing, quadratic probing, etc.).\n    *   **Chaining:** When a collision occurs, a linked list (or similar structure) is appended to the bucket.\n    *   **Load Factor ($\\alpha$):** The ratio of filled slots to total slots.\n    *   **The Threshold:** Around $\\alpha = 0.7$, open addressing performance drops significantly compared to chaining.\n    *   **Mechanics:**\n        *   Open addressing requires checking multiple slots.\n        *   Chaining stores data in a separate structure.\n        *   As $\\alpha$ increases, the number of collisions increases.\n        *   In open addressing, collisions lead to longer chains of probes.\n        *   In chaining, collisions lead to longer lists.\n    *   **Degradation:**\n        *   Open addressing: Probing overhead increases, collisions become frequent, memory fragmentation (if using specific probing schemes), and the \"worst case\" scenario where the table is full.\n        *   Chaining: Collisions are handled by the list, but the list grows.\n    *   **Specific Effects:**\n        1.  Increased Probing Distance: In open addressing, the probe sequence length grows as the table fills up.\n        2.  Memory Contention/Fragmentation: Open addressing often leads to clustering of keys in specific regions.\n        3.  Search Time: The time to find an element increases because the probe sequence gets longer.\n        4.  Hash Function Sensitivity: Open addressing is more",
+     "server_prompt_ms": 2077.575,
+     "server_predict_ms": 49114.559,
+     "started_at": 222487.166006648,
+     "finished_at": 222538.381889867
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.6338158257016568,
+    "max": 6.862599610602907,
+    "n": 200
+   }
+  },
+  {
+   "rep": 1,
+   "requests": [
+    {
+     "ttft_s": 1.874319372989703,
+     "total_s": 54.10329600100522,
+     "output_tokens": 512,
+     "prompt_tokens": 95,
+     "text": "Do not use any special characters like *, #, or !.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** Why does a hash table with open addressing degrade faster than one with chaining when the load factor passes 0.7?\n    *   **Constraints:**\n        *   Answer in full sentences.\n        *   Walk through the mechanics of probing.\n        *   Give at least three distinct effects that make the degradation visible in practice.\n        *   Do not use bullet points.\n        *   Do not summarize.\n        *   Do not stop after the first paragraph.\n        *   Do not use any special characters like *, #, or !.\n\n2.  **Deconstruct the Topic:**\n    *   **Open Addressing (Probing):** When a hash collision occurs, the algorithm tries the next slot (linear probing, quadratic probing, etc.).\n    *   **Chaining:** When a collision occurs, a linked list (or similar structure) is appended to the bucket.\n    *   **Load Factor ($\\alpha$):** The ratio of filled slots to total slots.\n    *   **The Threshold:** Around $\\alpha = 0.7$, open addressing performance drops significantly compared to chaining.\n    *   **Mechanics:**\n        *   Open addressing requires checking multiple slots.\n        *   Chaining stores data in a separate structure.\n        *   As $\\alpha$ increases, the number of collisions increases.\n        *   In open addressing, collisions lead to longer chains of probes.\n        *   In chaining, collisions lead to longer lists.\n    *   **Degradation:**\n        *   Open addressing: Probing overhead increases, collisions become frequent, memory fragmentation (if using specific probing schemes), and the \"worst case\" scenario where the table is full.\n        *   Chaining: Collisions are handled by the list, but the list grows.\n    *   **Specific Effects:**\n        1.  Increased Probing Distance: In open addressing, the probe sequence length grows as the table fills up.\n        2.  Memory Contention/Fragmentation: Open addressing often leads to clustering of keys in specific regions.\n        3.  Search Time: The time to find an element increases because the probe sequence gets longer.\n        4.  Hash Function Sensitivity: Open addressing is more",
+     "server_prompt_ms": 1851.707,
+     "server_predict_ms": 52227.914,
+     "started_at": 222662.8654223,
+     "finished_at": 222716.968718301
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.6719889698828854,
+    "max": 8.820287765568397,
+    "n": 212
+   }
+  },
+  {
+   "rep": 2,
+   "requests": [
+    {
+     "ttft_s": 5.123974704998545,
+     "total_s": 73.61728662799578,
+     "output_tokens": 512,
+     "prompt_tokens": 95,
+     "text": "Do not use any special characters like *, #, or !.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** Why does a hash table with open addressing degrade faster than one with chaining when the load factor passes 0.7?\n    *   **Constraints:**\n        *   Answer in full sentences.\n        *   Walk through the mechanics of probing.\n        *   Give at least three distinct effects that make the degradation visible in practice.\n        *   Do not use bullet points.\n        *   Do not summarize.\n        *   Do not stop after the first paragraph.\n        *   Do not use any special characters like *, #, or !.\n\n2.  **Deconstruct the Topic:**\n    *   **Open Addressing (Probing):** When a hash collision occurs, the algorithm tries the next slot (linear probing, quadratic probing, etc.).\n    *   **Chaining:** When a collision occurs, a linked list (or similar structure) is appended to the bucket.\n    *   **Load Factor ($\\alpha$):** The ratio of filled slots to total slots.\n    *   **The Threshold:** Around $\\alpha = 0.7$, open addressing performance drops significantly compared to chaining.\n    *   **Mechanics:**\n        *   Open addressing requires checking multiple slots.\n        *   Chaining stores data in a separate structure.\n        *   As $\\alpha$ increases, the number of collisions increases.\n        *   In open addressing, collisions lead to longer chains of probes.\n        *   In chaining, collisions lead to longer lists.\n    *   **Degradation:**\n        *   Open addressing: Probing overhead increases, collisions become frequent, memory fragmentation (if using specific probing schemes), and the \"worst case\" scenario where the table is full.\n        *   Chaining: Collisions are handled by the list, but the list grows.\n    *   **Specific Effects:**\n        1.  Increased Probing Distance: In open addressing, the probe sequence length grows as the table fills up.\n        2.  Memory Contention/Fragmentation: Open addressing often leads to clustering of keys in specific regions.\n        3.  Search Time: The time to find an element increases because the probe sequence gets longer.\n        4.  Hash Function Sensitivity: Open addressing is more",
+     "server_prompt_ms": 5092.723,
+     "server_predict_ms": 68493.717,
+     "started_at": 222861.545548895,
+     "finished_at": 222935.162835523
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.2706740366996874,
+    "max": 8.815335506026733,
+    "n": 288
+   }
+  },
+  {
+   "rep": 3,
+   "requests": [
+    {
+     "ttft_s": 2.8165637479978614,
+     "total_s": 71.59081577201141,
+     "output_tokens": 512,
+     "prompt_tokens": 95,
+     "text": "Do not use any special characters like *, #, or !.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** Why does a hash table with open addressing degrade faster than one with chaining when the load factor passes 0.7?\n    *   **Constraints:**\n        *   Answer in full sentences.\n        *   Walk through the mechanics of probing.\n        *   Give at least three distinct effects that make the degradation visible in practice.\n        *   Do not use bullet points.\n        *   Do not summarize.\n        *   Do not stop after the first paragraph.\n        *   Do not use any special characters like *, #, or !.\n\n2.  **Deconstruct the Topic:**\n    *   **Open Addressing (Probing):** When a hash collision occurs, the algorithm tries the next slot (linear probing, quadratic probing, etc.).\n    *   **Chaining:** When a collision occurs, a linked list (or similar structure) is appended to the bucket.\n    *   **Load Factor ($\\alpha$):** The ratio of filled slots to total slots.\n    *   **The Threshold:** Around $\\alpha = 0.7$, open addressing performance drops significantly compared to chaining.\n    *   **Mechanics:**\n        *   Open addressing requires checking multiple slots.\n        *   Chaining stores data in a separate structure.\n        *   As $\\alpha$ increases, the number of collisions increases.\n        *   In open addressing, collisions lead to longer chains of probes.\n        *   In chaining, collisions lead to longer lists.\n    *   **Degradation:**\n        *   Open addressing: Probing overhead increases, collisions become frequent, memory fragmentation (if using specific probing schemes), and the \"worst case\" scenario where the table is full.\n        *   Chaining: Collisions are handled by the list, but the list grows.\n    *   **Specific Effects:**\n        1.  Increased Probing Distance: In open addressing, the probe sequence length grows as the table fills up.\n        2.  Memory Contention/Fragmentation: Open addressing often leads to clustering of keys in specific regions.\n        3.  Search Time: The time to find an element increases because the probe sequence gets longer.\n        4.  Hash Function Sensitivity: Open addressing is more",
+     "server_prompt_ms": 2797.108,
+     "server_predict_ms": 68773.476,
+     "started_at": 223102.056898655,
+     "finished_at": 223173.647714427
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.3212542371018094,
+    "max": 8.829619217668037,
+    "n": 280
+   }
+  },
+  {
+   "rep": 4,
+   "requests": [
+    {
+     "ttft_s": 2.0745787500054576,
+     "total_s": 92.43067831700318,
+     "output_tokens": 512,
+     "prompt_tokens": 95,
+     "text": "Do not use any special characters like *, #, or !.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** Why does a hash table with open addressing degrade faster than one with chaining when the load factor passes 0.7?\n    *   **Constraints:**\n        *   Answer in full sentences.\n        *   Walk through the mechanics of probing.\n        *   Give at least three distinct effects that make the degradation visible in practice.\n        *   Do not use bullet points.\n        *   Do not summarize.\n        *   Do not stop after the first paragraph.\n        *   Do not use any special characters like *, #, or !.\n\n2.  **Deconstruct the Topic:**\n    *   **Open Addressing (Probing):** When a hash collision occurs, the algorithm tries the next slot (linear probing, quadratic probing, etc.).\n    *   **Chaining:** When a collision occurs, a linked list (or similar structure) is appended to the bucket.\n    *   **Load Factor ($\\alpha$):** The ratio of filled slots to total slots.\n    *   **The Threshold:** Around $\\alpha = 0.7$, open addressing performance drops significantly compared to chaining.\n    *   **Mechanics:**\n        *   Open addressing requires checking multiple slots.\n        *   Chaining stores data in a separate structure.\n        *   As $\\alpha$ increases, the number of collisions increases.\n        *   In open addressing, collisions lead to longer chains of probes.\n        *   In chaining, collisions lead to longer lists.\n    *   **Degradation:**\n        *   Open addressing: Probing overhead increases, collisions become frequent, memory fragmentation (if using specific probing schemes), and the \"worst case\" scenario where the table is full.\n        *   Chaining: Collisions are handled by the list, but the list grows.\n    *   **Specific Effects:**\n        1.  Increased Probing Distance: In open addressing, the probe sequence length grows as the table fills up.\n        2.  Memory Contention/Fragmentation: Open addressing often leads to clustering of keys in specific regions.\n        3.  Search Time: The time to find an element increases because the probe sequence gets longer.\n        4.  Hash Function Sensitivity: Open addressing is more",
+     "server_prompt_ms": 2048.82,
+     "server_predict_ms": 90355.288,
+     "started_at": 223395.64178217,
+     "finished_at": 223488.072460487
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.3372347406085308,
+    "max": 8.446880676422017,
+    "n": 362
+   }
+  }
+ ],
+ "server_log": [
+  "0.10.171.948 I srv    load_model: initializing, n_slots = 3, n_ctx_slot = 4096, kv_unified = 'false'"
+ ],
+ "interleaved": true,
+ "session": ""
+}

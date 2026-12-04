@@ -1,0 +1,153 @@
+{
+ "row": "llama-q8km",
+ "row_title": "llama-server, Q8_0, KV f16",
+ "cell": "long_in_cached",
+ "engine": "llama-server",
+ "engine_version": "unknown",
+ "model": "Qwen3.5-2B-Q8_0.gguf",
+ "model_bytes": 2012012800,
+ "server_args": [
+  "-c",
+  "12288",
+  "-np",
+  "3",
+  "-t",
+  "8",
+  "-b",
+  "2048",
+  "-ub",
+  "512",
+  "-fa",
+  "on"
+ ],
+ "prompt_file": "long.txt",
+ "prompt_tokens": 2236,
+ "n_predict": 128,
+ "concurrency": 1,
+ "cache_prompt": true,
+ "started_at": "2026-11-26T12:31:27+00:00",
+ "reps": 5,
+ "attempts": 5,
+ "rss": {
+  "before_kb": {
+   "VmRSS": 2330644,
+   "VmHWM": 2330644,
+   "VmSize": 3329672
+  },
+  "after_kb": {
+   "VmRSS": 2433004,
+   "VmHWM": 2433004,
+   "VmSize": 3396576
+  }
+ },
+ "samples": [
+  {
+   "rep": 0,
+   "requests": [
+    {
+     "ttft_s": 33.89744454700849,
+     "total_s": 44.064276046003215,
+     "output_tokens": 128,
+     "prompt_tokens": 2236,
+     "text": "Write the review in the first person, as if you are a researcher who has just\nfinished a benchmark run.\n\n<think>\n\n</think>\n\nAs I have just finished running the latest inference benchmark suite, I am left with a profound sense of anxiety regarding the validity of the numbers presented in the final report. The document claims to provide a comprehensive methodology, yet upon closer inspection, I realize that the \"methodology\" is actually a series of unspoken assumptions that are dangerously fragile. The primary issue is the lack of reproducibility; a number without a record of the specific model file, quantization level, engine build, context size, batch",
+     "server_prompt_ms": 33881.978,
+     "server_predict_ms": 10165.677,
+     "started_at": 223580.07862848,
+     "finished_at": 223624.142904526
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.702685851689303,
+    "max": 10.275366030626683,
+    "n": 173
+   }
+  },
+  {
+   "rep": 1,
+   "requests": [
+    {
+     "ttft_s": 0.139734595984919,
+     "total_s": 11.650276111991843,
+     "output_tokens": 128,
+     "prompt_tokens": 2236,
+     "text": "Write the review in the first person, as if you are a researcher who has just\nfinished a benchmark run.\n\n<think>\n\n</think>\n\nAs I have just finished running the latest inference benchmark suite, I am left with a profound sense of anxiety regarding the validity of the numbers presented in the final report. The document claims to provide a comprehensive methodology, yet upon closer inspection, I realize that the \"methodology\" is actually a series of unspoken assumptions that are dangerously fragile. The primary issue is the lack of reproducibility; a number without a record of the specific model file, quantization level, engine build, context size, batch",
+     "server_prompt_ms": 132.235,
+     "server_predict_ms": 11509.514,
+     "started_at": 223626.460298935,
+     "finished_at": 223638.110575047
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.395030976268126,
+    "max": 7.833365361482302,
+    "n": 46
+   }
+  },
+  {
+   "rep": 2,
+   "requests": [
+    {
+     "ttft_s": 0.18510932501521893,
+     "total_s": 16.329576477000955,
+     "output_tokens": 128,
+     "prompt_tokens": 2236,
+     "text": "Write the review in the first person, as if you are a researcher who has just\nfinished a benchmark run.\n\n<think>\n\n</think>\n\nAs I have just finished running the latest inference benchmark suite, I am left with a profound sense of anxiety regarding the validity of the numbers presented in the final report. The document claims to provide a comprehensive methodology, yet upon closer inspection, I realize that the \"methodology\" is actually a series of unspoken assumptions that are dangerously fragile. The primary issue is the lack of reproducibility; a number without a record of the specific model file, quantization level, engine build, context size, batch",
+     "server_prompt_ms": 177.75,
+     "server_predict_ms": 16135.978,
+     "started_at": 223640.423759909,
+     "finished_at": 223656.753336386
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.6850678060816144,
+    "max": 7.341953381552084,
+    "n": 64
+   }
+  },
+  {
+   "rep": 3,
+   "requests": [
+    {
+     "ttft_s": 0.38375588701455854,
+     "total_s": 18.01054201601073,
+     "output_tokens": 128,
+     "prompt_tokens": 2236,
+     "text": "Write the review in the first person, as if you are a researcher who has just\nfinished a benchmark run.\n\n<think>\n\n</think>\n\nAs I have just finished running the latest inference benchmark suite, I am left with a profound sense of anxiety regarding the validity of the numbers presented in the final report. The document claims to provide a comprehensive methodology, yet upon closer inspection, I realize that the \"methodology\" is actually a series of unspoken assumptions that are dangerously fragile. The primary issue is the lack of reproducibility; a number without a record of the specific model file, quantization level, engine build, context size, batch",
+     "server_prompt_ms": 375.634,
+     "server_predict_ms": 17625.266,
+     "started_at": 223659.070670625,
+     "finished_at": 223677.081212641
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.5465354683297705,
+    "max": 5.403949021366256,
+    "n": 71
+   }
+  },
+  {
+   "rep": 4,
+   "requests": [
+    {
+     "ttft_s": 0.19450579598196782,
+     "total_s": 16.24581821198808,
+     "output_tokens": 128,
+     "prompt_tokens": 2236,
+     "text": "Write the review in the first person, as if you are a researcher who has just\nfinished a benchmark run.\n\n<think>\n\n</think>\n\nAs I have just finished running the latest inference benchmark suite, I am left with a profound sense of anxiety regarding the validity of the numbers presented in the final report. The document claims to provide a comprehensive methodology, yet upon closer inspection, I realize that the \"methodology\" is actually a series of unspoken assumptions that are dangerously fragile. The primary issue is the lack of reproducibility; a number without a record of the specific model file, quantization level, engine build, context size, batch",
+     "server_prompt_ms": 187.065,
+     "server_predict_ms": 16050.016,
+     "started_at": 223679.39657646,
+     "finished_at": 223695.642394672
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.5490324317255175,
+    "max": 6.922102780317344,
+    "n": 63
+   }
+  }
+ ],
+ "server_log": [
+  "0.01.597.004 I srv    load_model: initializing, n_slots = 3, n_ctx_slot = 4096, kv_unified = 'false'"
+ ]
+}

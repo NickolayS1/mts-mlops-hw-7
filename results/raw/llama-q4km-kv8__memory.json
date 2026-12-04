@@ -1,0 +1,49 @@
+{
+ "row": "llama-q4km-kv8",
+ "row_title": "llama-server, Q4_K_M, KV q8_0",
+ "engine": "llama-server",
+ "engine_version": "unknown",
+ "model": "Qwen3.5-2B-Q4_K_M.gguf",
+ "model_bytes": 1280835840,
+ "server_args": [
+  "-c",
+  "12288",
+  "-np",
+  "3",
+  "-t",
+  "8",
+  "-b",
+  "2048",
+  "-ub",
+  "512",
+  "-fa",
+  "on",
+  "-ctk",
+  "q8_0",
+  "-ctv",
+  "q8_0"
+ ],
+ "n_ctx_total": 12288,
+ "n_slots": 3,
+ "snapshots": {
+  "idle": {
+   "VmRSS": 2051800,
+   "VmHWM": 2051800,
+   "VmSize": 3053680
+  },
+  "short": {
+   "VmRSS": 2103528,
+   "VmHWM": 2103528,
+   "VmSize": 3096896
+  },
+  "long": {
+   "VmRSS": 2197744,
+   "VmHWM": 2197744,
+   "VmSize": 3165272
+  }
+ },
+ "delta_short_mb": 50.515625,
+ "delta_long_mb": 92.0078125,
+ "short_prompt_tokens": 95,
+ "long_prompt_tokens": 2236
+}

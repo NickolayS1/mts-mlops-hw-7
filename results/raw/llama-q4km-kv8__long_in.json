@@ -1,0 +1,159 @@
+{
+ "row": "llama-q4km-kv8",
+ "row_title": "llama-server, Q4_K_M, KV q8_0",
+ "cell": "long_in",
+ "engine": "llama-server",
+ "engine_version": "unknown",
+ "model": "Qwen3.5-2B-Q4_K_M.gguf",
+ "model_bytes": 1280835840,
+ "server_args": [
+  "-c",
+  "12288",
+  "-np",
+  "3",
+  "-t",
+  "8",
+  "-b",
+  "2048",
+  "-ub",
+  "512",
+  "-fa",
+  "on",
+  "-ctk",
+  "q8_0",
+  "-ctv",
+  "q8_0"
+ ],
+ "prompt_file": "long.txt",
+ "prompt_tokens": 2236,
+ "n_predict": 128,
+ "concurrency": 1,
+ "cache_prompt": false,
+ "started_at": "2026-11-26T11:41:07+00:00",
+ "reps": 5,
+ "attempts": 5,
+ "rss": {
+  "before_kb": {
+   "VmRSS": 2403460,
+   "VmHWM": 2415056,
+   "VmSize": 3347776
+  },
+  "after_kb": {
+   "VmRSS": 2370924,
+   "VmHWM": 2415056,
+   "VmSize": 3312924
+  }
+ },
+ "samples": [
+  {
+   "rep": 0,
+   "requests": [
+    {
+     "ttft_s": 22.53436159598641,
+     "total_s": 30.73188512798515,
+     "output_tokens": 128,
+     "prompt_tokens": 2236,
+     "text": "Write the review in the first person, as if you are a researcher who has just\nfinished a benchmark run.\n\n<think>\n\n</think>\n\nAs I sit down to write this review, I am looking at a table of inference times that looks incredibly clean, but my skepticism is already rising because the methodology section is so sparse that it feels like a checklist rather than a scientific protocol. The document claims to be a comprehensive guide, yet it fails to document the specific model file, quantisation bit-width, engine build configuration, context size, batch sizes, and thread counts. Without these critical metadata fields, any number reported in the table is effectively",
+     "server_prompt_ms": 22493.861,
+     "server_predict_ms": 8196.535,
+     "started_at": 220570.978747298,
+     "finished_at": 220601.710632426
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.5898475310565716,
+    "max": 6.972168470226226,
+    "n": 121
+   }
+  },
+  {
+   "rep": 1,
+   "requests": [
+    {
+     "ttft_s": 22.621271865995368,
+     "total_s": 32.560832048009615,
+     "output_tokens": 128,
+     "prompt_tokens": 2236,
+     "text": "Write the review in the first person, as if you are a researcher who has just\nfinished a benchmark run.\n\n<think>\n\n</think>\n\nAs I sit down to write this review, I am looking at a table of inference times that looks incredibly clean, but my skepticism is already rising because the methodology section is so sparse that it feels like a checklist rather than a scientific protocol. The document claims to be a comprehensive guide, yet it fails to document the specific model file, quantisation bit-width, engine build configuration, context size, batch sizes, and thread counts. Without these critical metadata fields, any number reported in the table is effectively",
+     "server_prompt_ms": 22608.885,
+     "server_predict_ms": 9938.615,
+     "started_at": 220691.074221155,
+     "finished_at": 220723.635053203
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.559838471276589,
+    "max": 7.371275445876354,
+    "n": 128
+   }
+  },
+  {
+   "rep": 2,
+   "requests": [
+    {
+     "ttft_s": 23.34686140200938,
+     "total_s": 33.03319104501861,
+     "output_tokens": 128,
+     "prompt_tokens": 2236,
+     "text": "Write the review in the first person, as if you are a researcher who has just\nfinished a benchmark run.\n\n<think>\n\n</think>\n\nAs I sit down to write this review, I am looking at a table of inference times that looks incredibly clean, but my skepticism is already rising because the methodology section is so sparse that it feels like a checklist rather than a scientific protocol. The document claims to be a comprehensive guide, yet it fails to document the specific model file, quantisation bit-width, engine build configuration, context size, batch sizes, and thread counts. Without these critical metadata fields, any number reported in the table is effectively",
+     "server_prompt_ms": 23330.609,
+     "server_predict_ms": 9686.68,
+     "started_at": 220819.74276432,
+     "finished_at": 220852.775955365
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.5571366868347722,
+    "max": 6.383496640764067,
+    "n": 130
+   }
+  },
+  {
+   "rep": 3,
+   "requests": [
+    {
+     "ttft_s": 22.449583092005923,
+     "total_s": 30.55124386100215,
+     "output_tokens": 128,
+     "prompt_tokens": 2236,
+     "text": "Write the review in the first person, as if you are a researcher who has just\nfinished a benchmark run.\n\n<think>\n\n</think>\n\nAs I sit down to write this review, I am looking at a table of inference times that looks incredibly clean, but my skepticism is already rising because the methodology section is so sparse that it feels like a checklist rather than a scientific protocol. The document claims to be a comprehensive guide, yet it fails to document the specific model file, quantisation bit-width, engine build configuration, context size, batch sizes, and thread counts. Without these critical metadata fields, any number reported in the table is effectively",
+     "server_prompt_ms": 22438.074,
+     "server_predict_ms": 8099.208,
+     "started_at": 220966.564138172,
+     "finished_at": 220997.115382033
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.6299435772780158,
+    "max": 5.976685166053578,
+    "n": 120
+   }
+  },
+  {
+   "rep": 4,
+   "requests": [
+    {
+     "ttft_s": 22.92813542400836,
+     "total_s": 31.102541291009402,
+     "output_tokens": 128,
+     "prompt_tokens": 2236,
+     "text": "Write the review in the first person, as if you are a researcher who has just\nfinished a benchmark run.\n\n<think>\n\n</think>\n\nAs I sit down to write this review, I am looking at a table of inference times that looks incredibly clean, but my skepticism is already rising because the methodology section is so sparse that it feels like a checklist rather than a scientific protocol. The document claims to be a comprehensive guide, yet it fails to document the specific model file, quantisation bit-width, engine build configuration, context size, batch sizes, and thread counts. Without these critical metadata fields, any number reported in the table is effectively",
+     "server_prompt_ms": 22914.155,
+     "server_predict_ms": 8148.308,
+     "started_at": 221085.678347907,
+     "finished_at": 221116.780889198
+    }
+   ],
+   "foreign_load": {
+    "mean": 1.6269842277260573,
+    "max": 6.4864040560384595,
+    "n": 122
+   }
+  }
+ ],
+ "server_log": [
+  "0.02.245.081 I srv    load_model: initializing, n_slots = 3, n_ctx_slot = 4096, kv_unified = 'false'"
+ ],
+ "interleaved": true,
+ "session": ""
+}

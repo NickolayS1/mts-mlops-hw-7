@@ -1,0 +1,10 @@
+# Калибровка llama-bench: с Flash Attention и без
+# Снято 2026-12-04T19:31:02Z, модель Qwen3.5-2B-Q4_K_M.gguf, -t 8 -p 64 -n 32 -r 2
+
+## без Flash Attention
+| qwen35 2B Q4_K - Medium        |   1.18 GiB |     1.88 B | CPU        |       8 |            pp64 |         69.20 ± 1.20 |
+| qwen35 2B Q4_K - Medium        |   1.18 GiB |     1.88 B | CPU        |       8 |            tg32 |         10.43 ± 0.68 |
+
+## с Flash Attention (-fa 1)
+| qwen35 2B Q4_K - Medium        |   1.18 GiB |     1.88 B | CPU        |       8 |   1 |            pp64 |         66.07 ± 7.14 |
+| qwen35 2B Q4_K - Medium        |   1.18 GiB |     1.88 B | CPU        |       8 |   1 |            tg32 |         10.27 ± 0.23 |
